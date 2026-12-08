@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07",
- "updated_at": "2026-12-07T13:25:32+09:00",
+ "updated": "2026-12-08",
+ "updated_at": "2026-12-08T17:26:33+09:00",
  "source": "한국부동산원 청약홈 분양정보 조회 서비스 (공공데이터포털)",
  "report": {
-  "since": "2026-07-10",
+  "since": "2026-07-11",
   "kinds": {
    "apt": {
-    "rows": 153,
+    "rows": 147,
     "kept": 27
    },
    "offi": {
@@ -15,7 +15,7 @@
    },
    "remndr": {
     "rows": 159,
-    "kept": 7
+    "kept": 6
    },
    "rent": {
     "rows": 51,
@@ -23,7 +23,7 @@
    },
    "opt": {
     "rows": 259,
-    "kept": 3
+    "kept": 2
    }
   },
   "errors": [],
@@ -117,12 +117,12 @@
    }
   ],
   "counts": {
-   "청약중": 14,
-   "청약예정": 13,
-   "발표대기": 14
+   "청약중": 12,
+   "청약예정": 11,
+   "발표대기": 16
   },
-  "with_price": 41,
-  "with_competition": 10
+  "with_price": 39,
+  "with_competition": 13
  },
  "subscriptions": [
   {
@@ -800,260 +800,6 @@
    "scraped_date": "2026-11-27"
   },
   {
-   "id": "2026950089",
-   "pblanc_no": "2026950089",
-   "kind": "offi",
-   "name": "청라 아크원 푸르지오",
-   "type": "오피스텔",
-   "builder": "(주)청라스마트시티",
-   "region": "인천광역시",
-   "district": "서해구",
-   "address": "인천광역시 서해구 청라동 86-1번지(인천경제자유구역 청라국제도시 M5BL)",
-   "supply_count": 987,
-   "price_min": 98890,
-   "price_max": 140500,
-   "announce_date": "2026-11-20",
-   "start_date": "2026-12-07",
-   "end_date": "2026-12-07",
-   "win_date": "2026-12-11",
-   "contract_start": "2026-12-12",
-   "contract_end": "2026-12-13",
-   "move_in": "2031-08",
-   "status": "청약중",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950089&pblancNo=2026950089&houseSecd=02",
-   "homepage": "https://www.arkone-prugio.com",
-   "phone": "15516881",
-   "price_cap": false,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "105OA",
-     "area": 105.8507,
-     "supply": 141,
-     "special": 0,
-     "price": 98890
-    },
-    {
-     "type": "105OD",
-     "area": 105.9949,
-     "supply": 47,
-     "special": 0,
-     "price": 104350
-    },
-    {
-     "type": "105OC",
-     "area": 105.9992,
-     "supply": 94,
-     "special": 0,
-     "price": 99230
-    },
-    {
-     "type": "105OB",
-     "area": 105.9997,
-     "supply": 141,
-     "special": 0,
-     "price": 104060
-    },
-    {
-     "type": "121OB",
-     "area": 121.9796,
-     "supply": 141,
-     "special": 0,
-     "price": 120690
-    },
-    {
-     "type": "121OA",
-     "area": 121.9951,
-     "supply": 141,
-     "special": 0,
-     "price": 123690
-    },
-    {
-     "type": "136OA",
-     "area": 136.8426,
-     "supply": 141,
-     "special": 0,
-     "price": 140500
-    },
-    {
-     "type": "136OB",
-     "area": 136.9776,
-     "supply": 141,
-     "special": 0,
-     "price": 139220
-    }
-   ],
-   "competition": {},
-   "scraped_date": "2026-11-23"
-  },
-  {
-   "id": "2026930049",
-   "pblanc_no": "2026930049",
-   "kind": "remndr",
-   "name": "e편한세상 시흥장현 퍼스트베뉴",
-   "type": "APT 무순위·잔여세대",
-   "builder": "시흥도시공사",
-   "region": "경기도",
-   "district": "시흥시",
-   "address": "경기도 시흥시 장현천로155(시흥장현 공공주택지구 B-10블록)",
-   "supply_count": 1,
-   "price_min": 45700,
-   "price_max": 45700,
-   "announce_date": "2026-12-02",
-   "start_date": "2026-12-07",
-   "end_date": "2026-12-07",
-   "special_date": "2026-12-07",
-   "win_date": "2026-12-10",
-   "contract_start": "2027-01-19",
-   "contract_end": "2027-01-19",
-   "move_in": "2027-03",
-   "status": "청약중",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930049&pblancNo=2026930049",
-   "phone": "0313415336",
-   "price_cap": false,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "084.9903C",
-     "area": 109.4487,
-     "supply": 0,
-     "special": 1,
-     "price": 45700
-    }
-   ],
-   "competition": {},
-   "scraped_date": "2026-12-03"
-  },
-  {
-   "id": "2026910313",
-   "pblanc_no": "2026910313",
-   "kind": "remndr",
-   "name": "아크메르 동탄 99",
-   "type": "APT 무순위·잔여세대",
-   "builder": "케이비부동산신탁(주)",
-   "region": "경기도",
-   "district": "화성특례시 동탄구",
-   "address": "경기도 화성특례시 동탄구 반송동 99번지[동탄(1) M1-2-2블록]",
-   "supply_count": 371,
-   "price_min": 171420,
-   "price_max": 347450,
-   "announce_date": "2026-12-02",
-   "start_date": "2026-12-07",
-   "end_date": "2026-12-07",
-   "win_date": "2026-12-10",
-   "contract_start": "2026-12-12",
-   "contract_end": "2026-12-12",
-   "move_in": "2032-01",
-   "status": "청약중",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910313&pblancNo=2026910313",
-   "homepage": "https://아크메르동탄.kr",
-   "phone": "15228111",
-   "price_cap": false,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "084.9916A",
-     "area": 84.9916,
-     "supply": 289,
-     "special": 0,
-     "price": 171420
-    },
-    {
-     "type": "099.9965A",
-     "area": 99.9965,
-     "supply": 76,
-     "special": 0,
-     "price": 191440
-    },
-    {
-     "type": "148.9945E",
-     "area": 148.9945,
-     "supply": 1,
-     "special": 0,
-     "price": 316460
-    },
-    {
-     "type": "158.9937D",
-     "area": 158.9937,
-     "supply": 1,
-     "special": 0,
-     "price": 337600
-    },
-    {
-     "type": "162.9999C",
-     "area": 162.9999,
-     "supply": 4,
-     "special": 0,
-     "price": 347450
-    }
-   ],
-   "competition": {},
-   "scraped_date": "2026-12-03"
-  },
-  {
-   "id": "2026910312",
-   "pblanc_no": "2026910312",
-   "kind": "remndr",
-   "name": "아크메르 동탄 95",
-   "type": "APT 무순위·잔여세대",
-   "builder": "케이비부동산신탁(주)",
-   "region": "경기도",
-   "district": "화성특례시 동탄구",
-   "address": "경기도 화성특례시 동탄구 반송동 95번지[동탄(1) M1-1-2블록]",
-   "supply_count": 182,
-   "price_min": 171210,
-   "price_max": 401320,
-   "announce_date": "2026-12-02",
-   "start_date": "2026-12-07",
-   "end_date": "2026-12-07",
-   "win_date": "2026-12-10",
-   "contract_start": "2026-12-12",
-   "contract_end": "2026-12-12",
-   "move_in": "2032-01",
-   "status": "청약중",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910312&pblancNo=2026910312",
-   "homepage": "https://아크메르동탄.kr",
-   "phone": "15228111",
-   "price_cap": false,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "084.9970C",
-     "area": 84.997,
-     "supply": 110,
-     "special": 0,
-     "price": 171210
-    },
-    {
-     "type": "084.9998F",
-     "area": 84.9998,
-     "supply": 68,
-     "special": 0,
-     "price": 171530
-    },
-    {
-     "type": "184.9968B",
-     "area": 184.9968,
-     "supply": 2,
-     "special": 0,
-     "price": 391150
-    },
-    {
-     "type": "188.9949A",
-     "area": 188.9949,
-     "supply": 2,
-     "special": 0,
-     "price": 401320
-    }
-   ],
-   "competition": {},
-   "scraped_date": "2026-12-03"
-  },
-  {
    "id": "2026950100",
    "pblanc_no": "2026950100",
    "kind": "offi",
@@ -1073,7 +819,7 @@
    "contract_start": "2026-12-12",
    "contract_end": "2026-12-12",
    "move_in": "2031-02",
-   "status": "청약예정",
+   "status": "청약중",
    "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950100&pblancNo=2026950100&houseSecd=02",
    "homepage": "https://호반써밋에디션-위례.com/",
    "phone": "0260107900",
@@ -1126,7 +872,7 @@
    "contract_start": "2026-12-12",
    "contract_end": "2026-12-12",
    "move_in": "2029-12",
-   "status": "청약예정",
+   "status": "청약중",
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910308&pblancNo=2026910308",
    "homepage": "https://www.hwaseong-lottecastlesignature.com",
    "phone": "15511542",
@@ -2630,84 +2376,6 @@
    "scraped_date": "2026-11-30"
   },
   {
-   "id": "2026930047",
-   "pblanc_no": "2026930047",
-   "kind": "remndr",
-   "name": "청량리 롯데캐슬 하이루체",
-   "type": "APT 무순위·잔여세대",
-   "builder": "청량리제7구역주택재개발정비사업조합",
-   "region": "서울특별시",
-   "district": "동대문구",
-   "address": "서울특별시 동대문구 청량리동 199번지 일원",
-   "supply_count": 1,
-   "price_min": 82383,
-   "price_max": 82383,
-   "announce_date": "2026-11-26",
-   "start_date": "2026-12-02",
-   "end_date": "2026-12-02",
-   "win_date": "2026-12-07",
-   "contract_start": "2026-12-10",
-   "contract_end": "2026-12-10",
-   "move_in": "2026-12",
-   "status": "발표대기",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930047&pblancNo=2026930047",
-   "homepage": "https://www.lottecastle.co.kr/APT/AT00395/main/index.do",
-   "phone": "0232955769",
-   "price_cap": false,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "059.9314B",
-     "area": 81.5514,
-     "supply": 1,
-     "special": 0,
-     "price": 82383
-    }
-   ],
-   "competition": {},
-   "scraped_date": "2026-11-27"
-  },
-  {
-   "id": "2026940267",
-   "pblanc_no": "2026940267",
-   "kind": "opt",
-   "name": "달서자이 제니크",
-   "type": "APT 임의공급",
-   "builder": "교보자산신탁(주)",
-   "region": "대구광역시",
-   "district": "달서구",
-   "address": "대구광역시 달서구 본리동 661-9번지 일원",
-   "supply_count": 10,
-   "price_min": 59730,
-   "price_max": 59730,
-   "announce_date": "2026-11-30",
-   "start_date": "2026-12-02",
-   "end_date": "2026-12-02",
-   "win_date": "2026-12-07",
-   "contract_start": "2026-12-08",
-   "contract_end": "2026-12-08",
-   "move_in": "2027-02",
-   "status": "발표대기",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940267&pblancNo=2026940267",
-   "homepage": "http://xi.co.kr/ds",
-   "phone": "18332330",
-   "price_cap": false,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "084.8664B",
-     "area": 84.8664,
-     "supply": 10,
-     "special": 0,
-     "price": 59730
-    }
-   ],
-   "competition": {},
-   "scraped_date": "2026-12-01"
-  },
-  {
    "id": "2026940266",
    "pblanc_no": "2026940266",
    "kind": "opt",
@@ -2752,6 +2420,282 @@
    ],
    "competition": {},
    "scraped_date": "2026-12-01"
+  },
+  {
+   "id": "2026950089",
+   "pblanc_no": "2026950089",
+   "kind": "offi",
+   "name": "청라 아크원 푸르지오",
+   "type": "오피스텔",
+   "builder": "(주)청라스마트시티",
+   "region": "인천광역시",
+   "district": "서해구",
+   "address": "인천광역시 서해구 청라동 86-1번지(인천경제자유구역 청라국제도시 M5BL)",
+   "supply_count": 987,
+   "price_min": 98890,
+   "price_max": 140500,
+   "announce_date": "2026-11-20",
+   "start_date": "2026-12-07",
+   "end_date": "2026-12-07",
+   "win_date": "2026-12-11",
+   "contract_start": "2026-12-12",
+   "contract_end": "2026-12-13",
+   "move_in": "2031-08",
+   "status": "발표대기",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950089&pblancNo=2026950089&houseSecd=02",
+   "homepage": "https://www.arkone-prugio.com",
+   "phone": "15516881",
+   "price_cap": false,
+   "speculation_area": false,
+   "public_land": false,
+   "units": [
+    {
+     "type": "105OA",
+     "area": 105.8507,
+     "supply": 141,
+     "special": 0,
+     "price": 98890
+    },
+    {
+     "type": "105OD",
+     "area": 105.9949,
+     "supply": 47,
+     "special": 0,
+     "price": 104350
+    },
+    {
+     "type": "105OC",
+     "area": 105.9992,
+     "supply": 94,
+     "special": 0,
+     "price": 99230
+    },
+    {
+     "type": "105OB",
+     "area": 105.9997,
+     "supply": 141,
+     "special": 0,
+     "price": 104060
+    },
+    {
+     "type": "121OB",
+     "area": 121.9796,
+     "supply": 141,
+     "special": 0,
+     "price": 120690
+    },
+    {
+     "type": "121OA",
+     "area": 121.9951,
+     "supply": 141,
+     "special": 0,
+     "price": 123690
+    },
+    {
+     "type": "136OA",
+     "area": 136.8426,
+     "supply": 141,
+     "special": 0,
+     "price": 140500
+    },
+    {
+     "type": "136OB",
+     "area": 136.9776,
+     "supply": 141,
+     "special": 0,
+     "price": 139220
+    }
+   ],
+   "competition": {
+    "105OD㎡": 7.81,
+    "105OC㎡": 3.74,
+    "105OA㎡": 2.91,
+    "121OA㎡": 2.78,
+    "105OB㎡": 2.74,
+    "136OB㎡": 2.6,
+    "121OB㎡": 2.5,
+    "136OA㎡": 2.48
+   },
+   "scraped_date": "2026-11-23"
+  },
+  {
+   "id": "2026930049",
+   "pblanc_no": "2026930049",
+   "kind": "remndr",
+   "name": "e편한세상 시흥장현 퍼스트베뉴",
+   "type": "APT 무순위·잔여세대",
+   "builder": "시흥도시공사",
+   "region": "경기도",
+   "district": "시흥시",
+   "address": "경기도 시흥시 장현천로155(시흥장현 공공주택지구 B-10블록)",
+   "supply_count": 1,
+   "price_min": 45700,
+   "price_max": 45700,
+   "announce_date": "2026-12-02",
+   "start_date": "2026-12-07",
+   "end_date": "2026-12-07",
+   "special_date": "2026-12-07",
+   "win_date": "2026-12-10",
+   "contract_start": "2027-01-19",
+   "contract_end": "2027-01-19",
+   "move_in": "2027-03",
+   "status": "발표대기",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930049&pblancNo=2026930049",
+   "phone": "0313415336",
+   "price_cap": false,
+   "speculation_area": false,
+   "public_land": false,
+   "units": [
+    {
+     "type": "084.9903C",
+     "area": 109.4487,
+     "supply": 0,
+     "special": 1,
+     "price": 45700
+    }
+   ],
+   "competition": {},
+   "scraped_date": "2026-12-03"
+  },
+  {
+   "id": "2026910313",
+   "pblanc_no": "2026910313",
+   "kind": "remndr",
+   "name": "아크메르 동탄 99",
+   "type": "APT 무순위·잔여세대",
+   "builder": "케이비부동산신탁(주)",
+   "region": "경기도",
+   "district": "화성특례시 동탄구",
+   "address": "경기도 화성특례시 동탄구 반송동 99번지[동탄(1) M1-2-2블록]",
+   "supply_count": 371,
+   "price_min": 171420,
+   "price_max": 347450,
+   "announce_date": "2026-12-02",
+   "start_date": "2026-12-07",
+   "end_date": "2026-12-07",
+   "win_date": "2026-12-10",
+   "contract_start": "2026-12-12",
+   "contract_end": "2026-12-12",
+   "move_in": "2032-01",
+   "status": "발표대기",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910313&pblancNo=2026910313",
+   "homepage": "https://아크메르동탄.kr",
+   "phone": "15228111",
+   "price_cap": false,
+   "speculation_area": false,
+   "public_land": false,
+   "units": [
+    {
+     "type": "084.9916A",
+     "area": 84.9916,
+     "supply": 289,
+     "special": 0,
+     "price": 171420
+    },
+    {
+     "type": "099.9965A",
+     "area": 99.9965,
+     "supply": 76,
+     "special": 0,
+     "price": 191440
+    },
+    {
+     "type": "148.9945E",
+     "area": 148.9945,
+     "supply": 1,
+     "special": 0,
+     "price": 316460
+    },
+    {
+     "type": "158.9937D",
+     "area": 158.9937,
+     "supply": 1,
+     "special": 0,
+     "price": 337600
+    },
+    {
+     "type": "162.9999C",
+     "area": 162.9999,
+     "supply": 4,
+     "special": 0,
+     "price": 347450
+    }
+   ],
+   "competition": {
+    "84A㎡": 0.08,
+    "99A㎡": 0.07,
+    "148E㎡": 0.0,
+    "158D㎡": 0.0,
+    "162C㎡": 0.0
+   },
+   "competition_note": "전 주택형 미달 (신청자가 공급 세대수보다 적음)",
+   "scraped_date": "2026-12-03"
+  },
+  {
+   "id": "2026910312",
+   "pblanc_no": "2026910312",
+   "kind": "remndr",
+   "name": "아크메르 동탄 95",
+   "type": "APT 무순위·잔여세대",
+   "builder": "케이비부동산신탁(주)",
+   "region": "경기도",
+   "district": "화성특례시 동탄구",
+   "address": "경기도 화성특례시 동탄구 반송동 95번지[동탄(1) M1-1-2블록]",
+   "supply_count": 182,
+   "price_min": 171210,
+   "price_max": 401320,
+   "announce_date": "2026-12-02",
+   "start_date": "2026-12-07",
+   "end_date": "2026-12-07",
+   "win_date": "2026-12-10",
+   "contract_start": "2026-12-12",
+   "contract_end": "2026-12-12",
+   "move_in": "2032-01",
+   "status": "발표대기",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910312&pblancNo=2026910312",
+   "homepage": "https://아크메르동탄.kr",
+   "phone": "15228111",
+   "price_cap": false,
+   "speculation_area": false,
+   "public_land": false,
+   "units": [
+    {
+     "type": "084.9970C",
+     "area": 84.997,
+     "supply": 110,
+     "special": 0,
+     "price": 171210
+    },
+    {
+     "type": "084.9998F",
+     "area": 84.9998,
+     "supply": 68,
+     "special": 0,
+     "price": 171530
+    },
+    {
+     "type": "184.9968B",
+     "area": 184.9968,
+     "supply": 2,
+     "special": 0,
+     "price": 391150
+    },
+    {
+     "type": "188.9949A",
+     "area": 188.9949,
+     "supply": 2,
+     "special": 0,
+     "price": 401320
+    }
+   ],
+   "competition": {
+    "84C㎡": 0.13,
+    "84F㎡": 0.03,
+    "184B㎡": 0.0,
+    "188A㎡": 0.0
+   },
+   "competition_note": "전 주택형 미달 (신청자가 공급 세대수보다 적음)",
+   "scraped_date": "2026-12-03"
   }
  ]
 }
