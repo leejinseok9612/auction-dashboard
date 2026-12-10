@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-10",
- "updated_at": "2026-12-10T20:24:48+09:00",
+ "updated": "2026-12-11",
+ "updated_at": "2026-12-11T00:44:02+09:00",
  "source": "한국부동산원 청약홈 분양정보 조회 서비스 (공공데이터포털)",
  "report": {
-  "since": "2026-07-13",
+  "since": "2026-07-14",
   "kinds": {
    "apt": {
     "rows": 147,
-    "kept": 17
+    "kept": 16
    },
    "offi": {
-    "rows": 35,
-    "kept": 4
+    "rows": 0,
+    "kept": 0
    },
    "remndr": {
-    "rows": 162,
-    "kept": 9
+    "rows": 0,
+    "kept": 0
    },
    "rent": {
     "rows": 51,
@@ -104,336 +104,27 @@
     "SUPLY_HSHLDCO": 147
    },
    {
-    "CMPET_RATE": "(△93)",
+    "CMPET_RATE": "(△51)",
     "HOUSE_MANAGE_NO": "2026000612",
-    "HOUSE_TY": "059.8977B",
-    "MODEL_NO": "02",
+    "HOUSE_TY": "059.9390A",
+    "MODEL_NO": "01",
     "PBLANC_NO": "2026000612",
-    "REQ_CNT": "7",
+    "REQ_CNT": "6",
     "RESIDE_SECD": "01",
     "RESIDE_SENM": "해당지역",
-    "SUBSCRPT_RANK_CODE": 1,
-    "SUPLY_HSHLDCO": 100
+    "SUBSCRPT_RANK_CODE": 2,
+    "SUPLY_HSHLDCO": 147
    }
   ],
   "counts": {
-   "청약중": 4,
-   "청약예정": 11,
-   "발표대기": 17
+   "청약중": 2,
+   "청약예정": 6,
+   "발표대기": 10
   },
-  "with_price": 32,
-  "with_competition": 17
+  "with_price": 18,
+  "with_competition": 9
  },
  "subscriptions": [
-  {
-   "id": "2026000612",
-   "pblanc_no": "2026000612",
-   "kind": "apt",
-   "name": "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)",
-   "type": "APT · 민영",
-   "builder": "(주)디케이이엔씨",
-   "constructor": "(주)동일토건",
-   "region": "경기도",
-   "district": "용인시 처인구",
-   "address": "경기도 용인시 처인구 원삼면 용인 반도체 클러스터 일반산업단지 D1-2BL",
-   "supply_count": 661,
-   "price_min": 43200,
-   "price_max": 56800,
-   "announce_date": "2026-11-27",
-   "start_date": "2026-12-07",
-   "end_date": "2026-12-10",
-   "special_date": "2026-12-07",
-   "rank1_date": "2026-12-09",
-   "rank2_date": "2026-12-10",
-   "win_date": "2026-12-16",
-   "contract_start": "2026-12-28",
-   "contract_end": "2026-12-30",
-   "move_in": "2029-05",
-   "status": "청약중",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000612&pblancNo=2026000612",
-   "homepage": "https://용인동일하이빌파크밸리2단지.com",
-   "phone": "15330589",
-   "price_cap": true,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "059.8977B",
-     "area": 80.4519,
-     "supply": 16,
-     "special": 103,
-     "price": 43200
-    },
-    {
-     "type": "059.9390A",
-     "area": 80.8197,
-     "supply": 36,
-     "special": 214,
-     "price": 44300
-    },
-    {
-     "type": "071.8211B",
-     "area": 95.6642,
-     "supply": 14,
-     "special": 102,
-     "price": 49500
-    },
-    {
-     "type": "084.7577A",
-     "area": 112.6368,
-     "supply": 23,
-     "special": 153,
-     "price": 56800
-    }
-   ],
-   "competition": {
-    "84A㎡ 1순위": 0.74,
-    "59A㎡ 1순위": 0.61,
-    "59B㎡ 1순위": 0.3,
-    "71B㎡ 1순위": 0.25
-   },
-   "competition_note": "전 주택형 미달 (신청자가 공급 세대수보다 적음)",
-   "scraped_date": "2026-11-30"
-  },
-  {
-   "id": "2026000611",
-   "pblanc_no": "2026000611",
-   "kind": "apt",
-   "name": "병점복합타운 주복1블록 공공분양",
-   "type": "APT · 국민",
-   "builder": "한국토지주택공사 경기남부지역본부",
-   "constructor": "(주)태왕이앤씨,우경건설(주), 토브디엔씨(주)",
-   "region": "경기도",
-   "district": "화성시 병점구",
-   "address": "경기도 화성시 병점구 병점동, 진안동 일원 병점복합타운 내 주복1블록",
-   "supply_count": 726,
-   "price_min": 50089,
-   "price_max": 69218,
-   "announce_date": "2026-11-26",
-   "start_date": "2026-12-07",
-   "end_date": "2026-12-10",
-   "rank1_date": "2026-12-07",
-   "rank2_date": "2026-12-09",
-   "win_date": "2026-12-23",
-   "contract_start": "2027-03-09",
-   "contract_end": "2027-03-12",
-   "move_in": "2030-06",
-   "status": "청약중",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611",
-   "homepage": "https://apply.lh.or.kr",
-   "phone": "03180777989",
-   "price_cap": true,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "061.9800A",
-     "area": 85.8818,
-     "supply": 10,
-     "special": 26,
-     "price": 50089
-    },
-    {
-     "type": "063.8300A",
-     "area": 88.4452,
-     "supply": 14,
-     "special": 40,
-     "price": 51584
-    },
-    {
-     "type": "065.9900A",
-     "area": 91.4382,
-     "supply": 20,
-     "special": 58,
-     "price": 53858
-    },
-    {
-     "type": "066.9700A",
-     "area": 92.7961,
-     "supply": 9,
-     "special": 29,
-     "price": 54657
-    },
-    {
-     "type": "071.8800A",
-     "area": 99.5996,
-     "supply": 30,
-     "special": 89,
-     "price": 58665
-    },
-    {
-     "type": "072.9800A",
-     "area": 101.1238,
-     "supply": 30,
-     "special": 90,
-     "price": 59562
-    },
-    {
-     "type": "072.9800B",
-     "area": 101.1238,
-     "supply": 30,
-     "special": 90,
-     "price": 59562
-    },
-    {
-     "type": "073.9900A",
-     "area": 102.5233,
-     "supply": 30,
-     "special": 89,
-     "price": 60388
-    },
-    {
-     "type": "084.8100A",
-     "area": 117.5159,
-     "supply": 10,
-     "special": 32,
-     "price": 69218
-    }
-   ],
-   "competition": {},
-   "scraped_date": "2026-11-27"
-  },
-  {
-   "id": "2026950102",
-   "pblanc_no": "2026950102",
-   "kind": "offi",
-   "name": "왕십리역 어반홈스 A동",
-   "type": "오피스텔",
-   "builder": "교보자산신탁(주)",
-   "region": "서울특별시",
-   "district": "성동구",
-   "address": "서울특별시 성동구 도선동 114,115번지",
-   "supply_count": 17,
-   "price_min": 57018,
-   "price_max": 59520,
-   "announce_date": "2026-12-04",
-   "start_date": "2026-12-09",
-   "end_date": "2026-12-15",
-   "win_date": "2026-12-18",
-   "contract_start": "2026-12-19",
-   "contract_end": "2026-12-24",
-   "move_in": "2026-12",
-   "status": "청약중",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950102&pblancNo=2026950102&houseSecd=02",
-   "homepage": "https://www.왕십리역어반홈스.kr",
-   "phone": "16681252",
-   "price_cap": false,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "32E",
-     "area": 32.84,
-     "supply": 1,
-     "special": 0,
-     "price": 57018
-    },
-    {
-     "type": "35A",
-     "area": 35.83,
-     "supply": 3,
-     "special": 0,
-     "price": 59520
-    },
-    {
-     "type": "36C",
-     "area": 36.25,
-     "supply": 5,
-     "special": 0,
-     "price": 59312
-    },
-    {
-     "type": "37B",
-     "area": 37.05,
-     "supply": 3,
-     "special": 0,
-     "price": 59520
-    },
-    {
-     "type": "37F",
-     "area": 37.26,
-     "supply": 1,
-     "special": 0,
-     "price": 58478
-    },
-    {
-     "type": "38D",
-     "area": 38.04,
-     "supply": 4,
-     "special": 0,
-     "price": 58999
-    }
-   ],
-   "competition": {},
-   "scraped_date": "2026-12-07"
-  },
-  {
-   "id": "2026950101",
-   "pblanc_no": "2026950101",
-   "kind": "offi",
-   "name": "에르노 플레이스 위례",
-   "type": "오피스텔",
-   "builder": "주식회사 리원개발",
-   "region": "경기도",
-   "district": "성남시 수정구",
-   "address": "경기도 성남시 수정구 복정1 공공주택지구 업무1-2BL(복정동 195, 196, 197번지 일원)",
-   "supply_count": 142,
-   "price_min": 132200,
-   "price_max": 139100,
-   "announce_date": "2026-12-03",
-   "start_date": "2026-12-09",
-   "end_date": "2026-12-10",
-   "win_date": "2026-12-15",
-   "contract_start": "2026-12-16",
-   "contract_end": "2026-12-17",
-   "move_in": "2030-01",
-   "status": "청약중",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950101&pblancNo=2026950101&houseSecd=02",
-   "homepage": "https://에르노플레이스위례.kr",
-   "phone": "0222223955",
-   "price_cap": false,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "84OA",
-     "area": 84.73,
-     "supply": 56,
-     "special": 0,
-     "price": 132200
-    },
-    {
-     "type": "84OA1",
-     "area": 84.73,
-     "supply": 26,
-     "special": 0,
-     "price": 132200
-    },
-    {
-     "type": "84OPB",
-     "area": 84.93,
-     "supply": 2,
-     "special": 0,
-     "price": 139100
-    },
-    {
-     "type": "84OPA",
-     "area": 84.95,
-     "supply": 2,
-     "special": 0,
-     "price": 139100
-    },
-    {
-     "type": "84OB",
-     "area": 84.97,
-     "supply": 56,
-     "special": 0,
-     "price": 132500
-    }
-   ],
-   "competition": {},
-   "scraped_date": "2026-12-04"
-  },
   {
    "id": "2026940271",
    "pblanc_no": "2026940271",
@@ -454,7 +145,7 @@
    "contract_start": "2026-12-18",
    "contract_end": "2026-12-18",
    "move_in": "2030-01",
-   "status": "청약예정",
+   "status": "청약중",
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940271&pblancNo=2026940271",
    "homepage": "https://www.prugio.com/hb/2026/granpeak/",
    "phone": "16007710",
@@ -528,7 +219,7 @@
    "contract_start": "2026-12-19",
    "contract_end": "2026-12-19",
    "move_in": "2029-01",
-   "status": "청약예정",
+   "status": "청약중",
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940269&pblancNo=2026940269",
    "homepage": "https://www.sujain-pm2.co.kr",
    "phone": "15511710",
@@ -810,172 +501,6 @@
    "scraped_date": "2026-12-03"
   },
   {
-   "id": "2026910315",
-   "pblanc_no": "2026910315",
-   "kind": "remndr",
-   "name": "중앙하이츠 구성 플랫폼시티",
-   "type": "APT 무순위·잔여세대",
-   "builder": "마북동298의1번지일원가로주택정비사업조합",
-   "region": "경기도",
-   "district": "용인시 기흥구",
-   "address": "경기도 용인시 기흥구 마북동 298-1번지 일원",
-   "supply_count": 21,
-   "price_min": 57730,
-   "price_max": 85210,
-   "announce_date": "2026-12-09",
-   "start_date": "2026-12-14",
-   "end_date": "2026-12-14",
-   "win_date": "2026-12-17",
-   "contract_start": "2026-12-22",
-   "contract_end": "2026-12-22",
-   "move_in": "2028-06",
-   "status": "청약예정",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910315&pblancNo=2026910315",
-   "homepage": "https://www.중앙하이츠구성플랫폼시티.com",
-   "phone": "18991008",
-   "price_cap": false,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "059.9670A",
-     "area": 59.967,
-     "supply": 1,
-     "special": 0,
-     "price": 57730
-    },
-    {
-     "type": "074.9857",
-     "area": 74.9857,
-     "supply": 6,
-     "special": 0,
-     "price": 75080
-    },
-    {
-     "type": "079.9780",
-     "area": 79.978,
-     "supply": 9,
-     "special": 0,
-     "price": 82270
-    },
-    {
-     "type": "084.9932",
-     "area": 84.9932,
-     "supply": 5,
-     "special": 0,
-     "price": 85210
-    }
-   ],
-   "competition": {},
-   "scraped_date": "2026-12-10"
-  },
-  {
-   "id": "2026910321",
-   "pblanc_no": "2026910321",
-   "kind": "remndr",
-   "name": "청라 아크원 푸르지오",
-   "type": "APT 무순위·잔여세대",
-   "builder": "(주)청라스마트시티",
-   "region": "인천광역시",
-   "district": "서해구",
-   "address": "인천광역시 서해구 청라동 86-1번지 (청라국제업무단지 M5BL)",
-   "supply_count": 324,
-   "price_min": 88210,
-   "price_max": 117100,
-   "announce_date": "2026-12-08",
-   "start_date": "2026-12-14",
-   "end_date": "2026-12-14",
-   "win_date": "2026-12-17",
-   "contract_start": "2026-12-23",
-   "contract_end": "2026-12-23",
-   "move_in": "2031-08",
-   "status": "청약예정",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910321&pblancNo=2026910321",
-   "homepage": "https://www.arkone-prugio.com",
-   "phone": "15516881",
-   "price_cap": false,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "084.8592C",
-     "area": 84.8592,
-     "supply": 59,
-     "special": 0,
-     "price": 88210
-    },
-    {
-     "type": "084.9210B",
-     "area": 84.921,
-     "supply": 33,
-     "special": 0,
-     "price": 89920
-    },
-    {
-     "type": "084.9443A",
-     "area": 84.9443,
-     "supply": 102,
-     "special": 0,
-     "price": 92070
-    },
-    {
-     "type": "084.9540D",
-     "area": 84.954,
-     "supply": 77,
-     "special": 0,
-     "price": 90350
-    },
-    {
-     "type": "103.8518A",
-     "area": 103.8518,
-     "supply": 53,
-     "special": 0,
-     "price": 117100
-    }
-   ],
-   "competition": {},
-   "scraped_date": "2026-12-09"
-  },
-  {
-   "id": "2026910320",
-   "pblanc_no": "2026910320",
-   "kind": "remndr",
-   "name": "평택 고덕 우미 린 더 프리미어",
-   "type": "APT 무순위·잔여세대",
-   "builder": "우미건설(주),지에스건설(주),이에스아이주식회사",
-   "region": "경기도",
-   "district": "평택시",
-   "address": "경기도 평택시 고덕 국제화계획지구 내 Abc-33블록",
-   "supply_count": 5,
-   "price_min": 66760,
-   "price_max": 66760,
-   "announce_date": "2026-12-08",
-   "start_date": "2026-12-14",
-   "end_date": "2026-12-14",
-   "win_date": "2026-12-17",
-   "contract_start": "2026-12-22",
-   "contract_end": "2026-12-22",
-   "move_in": "2029-05",
-   "status": "청약예정",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910320&pblancNo=2026910320",
-   "homepage": "https://pg2.lynn.co.kr/",
-   "phone": "0316661003",
-   "price_cap": false,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "111.5911A",
-     "area": 111.5911,
-     "supply": 5,
-     "special": 0,
-     "price": 66760
-    }
-   ],
-   "competition": {},
-   "scraped_date": "2026-12-09"
-  },
-  {
    "id": "2026000621",
    "pblanc_no": "2026000621",
    "kind": "apt",
@@ -1102,80 +627,73 @@
    "scraped_date": "2026-12-07"
   },
   {
-   "id": "2026000589",
-   "pblanc_no": "2026000589",
+   "id": "2026000612",
+   "pblanc_no": "2026000612",
    "kind": "apt",
-   "name": "트리븐 가흥",
+   "name": "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)",
    "type": "APT · 민영",
-   "builder": "한국자산신탁(주)",
-   "constructor": "두산에너빌리티(주)",
-   "region": "경상북도",
-   "district": "영주시",
-   "address": "경상북도 영주시 가흥동 1059-10 일원",
-   "supply_count": 765,
-   "price_min": 49900,
-   "price_max": 76100,
+   "builder": "(주)디케이이엔씨",
+   "constructor": "(주)동일토건",
+   "region": "경기도",
+   "district": "용인시 처인구",
+   "address": "경기도 용인시 처인구 원삼면 용인 반도체 클러스터 일반산업단지 D1-2BL",
+   "supply_count": 661,
+   "price_min": 43200,
+   "price_max": 56800,
    "announce_date": "2026-11-27",
-   "start_date": "2026-12-02",
-   "end_date": "2026-12-04",
-   "special_date": "2026-12-02",
-   "rank1_date": "2026-12-03",
-   "rank2_date": "2026-12-04",
-   "win_date": "2026-12-10",
-   "contract_start": "2026-12-21",
-   "contract_end": "2026-12-23",
-   "move_in": "2030-02",
+   "start_date": "2026-12-07",
+   "end_date": "2026-12-10",
+   "special_date": "2026-12-07",
+   "rank1_date": "2026-12-09",
+   "rank2_date": "2026-12-10",
+   "win_date": "2026-12-16",
+   "contract_start": "2026-12-28",
+   "contract_end": "2026-12-30",
+   "move_in": "2029-05",
    "status": "발표대기",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000589&pblancNo=2026000589",
-   "homepage": "https://www.trivn-doosan-gaheung.com",
-   "phone": "0546338898",
-   "price_cap": false,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000612&pblancNo=2026000612",
+   "homepage": "https://용인동일하이빌파크밸리2단지.com",
+   "phone": "15330589",
+   "price_cap": true,
    "speculation_area": false,
    "public_land": false,
    "units": [
     {
-     "type": "084.8065B",
-     "area": 108.3191,
-     "supply": 51,
-     "special": 62,
-     "price": 49900
+     "type": "059.8977B",
+     "area": 80.4519,
+     "supply": 16,
+     "special": 103,
+     "price": 43200
     },
     {
-     "type": "084.9772A",
-     "area": 109.1454,
-     "supply": 136,
-     "special": 165,
-     "price": 52700
+     "type": "059.9390A",
+     "area": 80.8197,
+     "supply": 36,
+     "special": 214,
+     "price": 44300
     },
     {
-     "type": "084.8909C",
-     "area": 109.342,
-     "supply": 123,
-     "special": 148,
-     "price": 55600
+     "type": "071.8211B",
+     "area": 95.6642,
+     "supply": 14,
+     "special": 102,
+     "price": 49500
     },
     {
-     "type": "084.8894D",
-     "area": 109.8892,
-     "supply": 11,
-     "special": 12,
-     "price": 55700
-    },
-    {
-     "type": "113.9804",
-     "area": 144.4569,
-     "supply": 49,
-     "special": 8,
-     "price": 76100
+     "type": "084.7577A",
+     "area": 112.6368,
+     "supply": 23,
+     "special": 153,
+     "price": 56800
     }
    ],
    "competition": {
-    "84A㎡ 1순위": 2.23,
-    "84C㎡ 1순위": 1.17,
-    "84D㎡ 1순위": 1.05,
-    "113㎡ 1순위": 0.49,
-    "84B㎡ 1순위": 0.23
+    "84A㎡ 1순위": 0.74,
+    "59A㎡ 1순위": 0.61,
+    "59B㎡ 1순위": 0.3,
+    "71B㎡ 1순위": 0.25
    },
+   "competition_note": "전 주택형 미달 (신청자가 공급 세대수보다 적음)",
    "scraped_date": "2026-11-30"
   },
   {
@@ -1665,6 +1183,104 @@
    "scraped_date": "2026-11-30"
   },
   {
+   "id": "2026000611",
+   "pblanc_no": "2026000611",
+   "kind": "apt",
+   "name": "병점복합타운 주복1블록 공공분양",
+   "type": "APT · 국민",
+   "builder": "한국토지주택공사 경기남부지역본부",
+   "constructor": "(주)태왕이앤씨,우경건설(주), 토브디엔씨(주)",
+   "region": "경기도",
+   "district": "화성시 병점구",
+   "address": "경기도 화성시 병점구 병점동, 진안동 일원 병점복합타운 내 주복1블록",
+   "supply_count": 726,
+   "price_min": 50089,
+   "price_max": 69218,
+   "announce_date": "2026-11-26",
+   "start_date": "2026-12-07",
+   "end_date": "2026-12-10",
+   "rank1_date": "2026-12-07",
+   "rank2_date": "2026-12-09",
+   "win_date": "2026-12-23",
+   "contract_start": "2027-03-09",
+   "contract_end": "2027-03-12",
+   "move_in": "2030-06",
+   "status": "발표대기",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611",
+   "homepage": "https://apply.lh.or.kr",
+   "phone": "03180777989",
+   "price_cap": true,
+   "speculation_area": false,
+   "public_land": false,
+   "units": [
+    {
+     "type": "061.9800A",
+     "area": 85.8818,
+     "supply": 10,
+     "special": 26,
+     "price": 50089
+    },
+    {
+     "type": "063.8300A",
+     "area": 88.4452,
+     "supply": 14,
+     "special": 40,
+     "price": 51584
+    },
+    {
+     "type": "065.9900A",
+     "area": 91.4382,
+     "supply": 20,
+     "special": 58,
+     "price": 53858
+    },
+    {
+     "type": "066.9700A",
+     "area": 92.7961,
+     "supply": 9,
+     "special": 29,
+     "price": 54657
+    },
+    {
+     "type": "071.8800A",
+     "area": 99.5996,
+     "supply": 30,
+     "special": 89,
+     "price": 58665
+    },
+    {
+     "type": "072.9800A",
+     "area": 101.1238,
+     "supply": 30,
+     "special": 90,
+     "price": 59562
+    },
+    {
+     "type": "072.9800B",
+     "area": 101.1238,
+     "supply": 30,
+     "special": 90,
+     "price": 59562
+    },
+    {
+     "type": "073.9900A",
+     "area": 102.5233,
+     "supply": 30,
+     "special": 89,
+     "price": 60388
+    },
+    {
+     "type": "084.8100A",
+     "area": 117.5159,
+     "supply": 10,
+     "special": 32,
+     "price": 69218
+    }
+   ],
+   "competition": {},
+   "scraped_date": "2026-11-27"
+  },
+  {
    "id": "2026000568",
    "pblanc_no": "2026000568",
    "kind": "apt",
@@ -1732,480 +1348,6 @@
     "137㎡ 1순위": 0.0
    },
    "scraped_date": "2026-11-27"
-  },
-  {
-   "id": "2026950089",
-   "pblanc_no": "2026950089",
-   "kind": "offi",
-   "name": "청라 아크원 푸르지오",
-   "type": "오피스텔",
-   "builder": "(주)청라스마트시티",
-   "region": "인천광역시",
-   "district": "서해구",
-   "address": "인천광역시 서해구 청라동 86-1번지(인천경제자유구역 청라국제도시 M5BL)",
-   "supply_count": 987,
-   "price_min": 98890,
-   "price_max": 140500,
-   "announce_date": "2026-11-20",
-   "start_date": "2026-12-07",
-   "end_date": "2026-12-07",
-   "win_date": "2026-12-11",
-   "contract_start": "2026-12-12",
-   "contract_end": "2026-12-13",
-   "move_in": "2031-08",
-   "status": "발표대기",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950089&pblancNo=2026950089&houseSecd=02",
-   "homepage": "https://www.arkone-prugio.com",
-   "phone": "15516881",
-   "price_cap": false,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "105OA",
-     "area": 105.8507,
-     "supply": 141,
-     "special": 0,
-     "price": 98890
-    },
-    {
-     "type": "105OD",
-     "area": 105.9949,
-     "supply": 47,
-     "special": 0,
-     "price": 104350
-    },
-    {
-     "type": "105OC",
-     "area": 105.9992,
-     "supply": 94,
-     "special": 0,
-     "price": 99230
-    },
-    {
-     "type": "105OB",
-     "area": 105.9997,
-     "supply": 141,
-     "special": 0,
-     "price": 104060
-    },
-    {
-     "type": "121OB",
-     "area": 121.9796,
-     "supply": 141,
-     "special": 0,
-     "price": 120690
-    },
-    {
-     "type": "121OA",
-     "area": 121.9951,
-     "supply": 141,
-     "special": 0,
-     "price": 123690
-    },
-    {
-     "type": "136OA",
-     "area": 136.8426,
-     "supply": 141,
-     "special": 0,
-     "price": 140500
-    },
-    {
-     "type": "136OB",
-     "area": 136.9776,
-     "supply": 141,
-     "special": 0,
-     "price": 139220
-    }
-   ],
-   "competition": {
-    "105OD㎡": 7.81,
-    "105OC㎡": 3.74,
-    "105OA㎡": 2.91,
-    "121OA㎡": 2.78,
-    "105OB㎡": 2.74,
-    "136OB㎡": 2.6,
-    "121OB㎡": 2.5,
-    "136OA㎡": 2.48
-   },
-   "scraped_date": "2026-11-23"
-  },
-  {
-   "id": "2026930049",
-   "pblanc_no": "2026930049",
-   "kind": "remndr",
-   "name": "e편한세상 시흥장현 퍼스트베뉴",
-   "type": "APT 무순위·잔여세대",
-   "builder": "시흥도시공사",
-   "region": "경기도",
-   "district": "시흥시",
-   "address": "경기도 시흥시 장현천로155(시흥장현 공공주택지구 B-10블록)",
-   "supply_count": 1,
-   "price_min": 45700,
-   "price_max": 45700,
-   "announce_date": "2026-12-02",
-   "start_date": "2026-12-07",
-   "end_date": "2026-12-07",
-   "special_date": "2026-12-07",
-   "win_date": "2026-12-10",
-   "contract_start": "2027-01-19",
-   "contract_end": "2027-01-19",
-   "move_in": "2027-03",
-   "status": "발표대기",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930049&pblancNo=2026930049",
-   "phone": "0313415336",
-   "price_cap": false,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "084.9903C",
-     "area": 109.4487,
-     "supply": 0,
-     "special": 1,
-     "price": 45700
-    }
-   ],
-   "competition": {},
-   "scraped_date": "2026-12-03"
-  },
-  {
-   "id": "2026910313",
-   "pblanc_no": "2026910313",
-   "kind": "remndr",
-   "name": "아크메르 동탄 99",
-   "type": "APT 무순위·잔여세대",
-   "builder": "케이비부동산신탁(주)",
-   "region": "경기도",
-   "district": "화성특례시 동탄구",
-   "address": "경기도 화성특례시 동탄구 반송동 99번지[동탄(1) M1-2-2블록]",
-   "supply_count": 371,
-   "price_min": 171420,
-   "price_max": 347450,
-   "announce_date": "2026-12-02",
-   "start_date": "2026-12-07",
-   "end_date": "2026-12-07",
-   "win_date": "2026-12-10",
-   "contract_start": "2026-12-12",
-   "contract_end": "2026-12-12",
-   "move_in": "2032-01",
-   "status": "발표대기",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910313&pblancNo=2026910313",
-   "homepage": "https://아크메르동탄.kr",
-   "phone": "15228111",
-   "price_cap": false,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "084.9916A",
-     "area": 84.9916,
-     "supply": 289,
-     "special": 0,
-     "price": 171420
-    },
-    {
-     "type": "099.9965A",
-     "area": 99.9965,
-     "supply": 76,
-     "special": 0,
-     "price": 191440
-    },
-    {
-     "type": "148.9945E",
-     "area": 148.9945,
-     "supply": 1,
-     "special": 0,
-     "price": 316460
-    },
-    {
-     "type": "158.9937D",
-     "area": 158.9937,
-     "supply": 1,
-     "special": 0,
-     "price": 337600
-    },
-    {
-     "type": "162.9999C",
-     "area": 162.9999,
-     "supply": 4,
-     "special": 0,
-     "price": 347450
-    }
-   ],
-   "competition": {
-    "84A㎡": 0.08,
-    "99A㎡": 0.07,
-    "148E㎡": 0.0,
-    "158D㎡": 0.0,
-    "162C㎡": 0.0
-   },
-   "competition_note": "전 주택형 미달 (신청자가 공급 세대수보다 적음)",
-   "scraped_date": "2026-12-03"
-  },
-  {
-   "id": "2026910312",
-   "pblanc_no": "2026910312",
-   "kind": "remndr",
-   "name": "아크메르 동탄 95",
-   "type": "APT 무순위·잔여세대",
-   "builder": "케이비부동산신탁(주)",
-   "region": "경기도",
-   "district": "화성특례시 동탄구",
-   "address": "경기도 화성특례시 동탄구 반송동 95번지[동탄(1) M1-1-2블록]",
-   "supply_count": 182,
-   "price_min": 171210,
-   "price_max": 401320,
-   "announce_date": "2026-12-02",
-   "start_date": "2026-12-07",
-   "end_date": "2026-12-07",
-   "win_date": "2026-12-10",
-   "contract_start": "2026-12-12",
-   "contract_end": "2026-12-12",
-   "move_in": "2032-01",
-   "status": "발표대기",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910312&pblancNo=2026910312",
-   "homepage": "https://아크메르동탄.kr",
-   "phone": "15228111",
-   "price_cap": false,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "084.9970C",
-     "area": 84.997,
-     "supply": 110,
-     "special": 0,
-     "price": 171210
-    },
-    {
-     "type": "084.9998F",
-     "area": 84.9998,
-     "supply": 68,
-     "special": 0,
-     "price": 171530
-    },
-    {
-     "type": "184.9968B",
-     "area": 184.9968,
-     "supply": 2,
-     "special": 0,
-     "price": 391150
-    },
-    {
-     "type": "188.9949A",
-     "area": 188.9949,
-     "supply": 2,
-     "special": 0,
-     "price": 401320
-    }
-   ],
-   "competition": {
-    "84C㎡": 0.13,
-    "84F㎡": 0.03,
-    "184B㎡": 0.0,
-    "188A㎡": 0.0
-   },
-   "competition_note": "전 주택형 미달 (신청자가 공급 세대수보다 적음)",
-   "scraped_date": "2026-12-03"
-  },
-  {
-   "id": "2026950100",
-   "pblanc_no": "2026950100",
-   "kind": "offi",
-   "name": "호반써밋 에디션 위례",
-   "type": "오피스텔",
-   "builder": "(주)호반건설",
-   "region": "경기도",
-   "district": "하남시",
-   "address": "경기도 하남시 학암동 648, 648-1 일원 (위례택지개발지구 일반상업용지 9-1, 9-2BL)",
-   "supply_count": 576,
-   "price_min": 175170,
-   "price_max": 478600,
-   "announce_date": "2026-12-03",
-   "start_date": "2026-12-08",
-   "end_date": "2026-12-08",
-   "win_date": "2026-12-11",
-   "contract_start": "2026-12-12",
-   "contract_end": "2026-12-12",
-   "move_in": "2031-02",
-   "status": "발표대기",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950100&pblancNo=2026950100&houseSecd=02",
-   "homepage": "https://호반써밋에디션-위례.com/",
-   "phone": "0260107900",
-   "price_cap": false,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "121B",
-     "area": 121.7587,
-     "supply": 284,
-     "special": 0,
-     "price": 183740
-    },
-    {
-     "type": "121A",
-     "area": 121.9062,
-     "supply": 284,
-     "special": 0,
-     "price": 175170
-    },
-    {
-     "type": "186",
-     "area": 186.9725,
-     "supply": 8,
-     "special": 0,
-     "price": 478600
-    }
-   ],
-   "competition": {
-    "186㎡": 2.25,
-    "121B㎡": 1.97,
-    "121A㎡": 0.86
-   },
-   "scraped_date": "2026-12-07"
-  },
-  {
-   "id": "2026910308",
-   "pblanc_no": "2026910308",
-   "kind": "remndr",
-   "name": "화성 향남 롯데캐슬 시그니처",
-   "type": "APT 무순위·잔여세대",
-   "builder": "신영부동산신탁 주식회사",
-   "region": "경기도",
-   "district": "화성시 만세구",
-   "address": "경기도 화성시 만세구 향남읍 상신리 산 13-13 일원",
-   "supply_count": 37,
-   "price_min": 53900,
-   "price_max": 53900,
-   "announce_date": "2026-12-02",
-   "start_date": "2026-12-08",
-   "end_date": "2026-12-08",
-   "win_date": "2026-12-11",
-   "contract_start": "2026-12-12",
-   "contract_end": "2026-12-12",
-   "move_in": "2029-12",
-   "status": "발표대기",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910308&pblancNo=2026910308",
-   "homepage": "https://www.hwaseong-lottecastlesignature.com",
-   "phone": "15511542",
-   "price_cap": false,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "084.4447D",
-     "area": 84.4447,
-     "supply": 37,
-     "special": 0,
-     "price": 53900
-    }
-   ],
-   "competition": {
-    "84D㎡": 1.62
-   },
-   "scraped_date": "2026-12-03"
-  },
-  {
-   "id": "2026910310",
-   "pblanc_no": "2026910310",
-   "kind": "remndr",
-   "name": "계양신도시 카이브 유보라(AC3BL)",
-   "type": "APT 무순위·잔여세대",
-   "builder": "(주)반도건설",
-   "region": "인천광역시",
-   "district": "계양구",
-   "address": "인천광역시 계양구 동양동 458-3번지 일원 (인천계양 테크노밸리 공공주택지구 AC3블록)",
-   "supply_count": 190,
-   "price_min": 81850,
-   "price_max": 82600,
-   "announce_date": "2026-12-04",
-   "start_date": "2026-12-09",
-   "end_date": "2026-12-09",
-   "win_date": "2026-12-14",
-   "contract_start": "2026-12-17",
-   "contract_end": "2026-12-17",
-   "move_in": "2029-08",
-   "status": "발표대기",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910310&pblancNo=2026910310",
-   "homepage": "https://www.gy-bando.com",
-   "phone": "18000320",
-   "price_cap": false,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "084.3473A",
-     "area": 84.3473,
-     "supply": 170,
-     "special": 0,
-     "price": 82600
-    },
-    {
-     "type": "084.9714E",
-     "area": 84.9714,
-     "supply": 20,
-     "special": 0,
-     "price": 81850
-    }
-   ],
-   "competition": {
-    "84E㎡": 0.5,
-    "84A㎡": 0.15
-   },
-   "competition_note": "전 주택형 미달 (신청자가 공급 세대수보다 적음)",
-   "scraped_date": "2026-12-07"
-  },
-  {
-   "id": "2026910309",
-   "pblanc_no": "2026910309",
-   "kind": "remndr",
-   "name": "계양신도시 카이브 유보라(AC4BL)",
-   "type": "APT 무순위·잔여세대",
-   "builder": "(주)반도건설",
-   "region": "인천광역시",
-   "district": "계양구",
-   "address": "인천광역시 계양구 동양동 420-3번지 일원 (인천계양 테크노밸리 공공주택지구 AC4블록)",
-   "supply_count": 176,
-   "price_min": 81450,
-   "price_max": 82200,
-   "announce_date": "2026-12-04",
-   "start_date": "2026-12-09",
-   "end_date": "2026-12-09",
-   "win_date": "2026-12-14",
-   "contract_start": "2026-12-17",
-   "contract_end": "2026-12-17",
-   "move_in": "2029-08",
-   "status": "발표대기",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910309&pblancNo=2026910309",
-   "homepage": "https://www.gy-bando.com",
-   "phone": "18000320",
-   "price_cap": false,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "084.3473A",
-     "area": 84.3473,
-     "supply": 157,
-     "special": 0,
-     "price": 82200
-    },
-    {
-     "type": "084.9714E",
-     "area": 84.9714,
-     "supply": 19,
-     "special": 0,
-     "price": 81450
-    }
-   ],
-   "competition": {
-    "84E㎡": 0.26,
-    "84A㎡": 0.11
-   },
-   "competition_note": "전 주택형 미달 (신청자가 공급 세대수보다 적음)",
-   "scraped_date": "2026-12-07"
   }
  ]
 }
