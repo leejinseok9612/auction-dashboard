@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-12",
- "updated_at": "2026-12-12T01:54:36+09:00",
+ "updated": "2026-12-14",
+ "updated_at": "2026-12-14T19:55:44+09:00",
  "source": "한국부동산원 청약홈 분양정보 조회 서비스 (공공데이터포털)",
  "report": {
-  "since": "2026-07-15",
+  "since": "2026-07-17",
   "kinds": {
    "apt": {
-    "rows": 155,
+    "rows": 151,
     "kept": 24
    },
    "offi": {
@@ -14,7 +14,7 @@
     "kept": 2
    },
    "remndr": {
-    "rows": 164,
+    "rows": 156,
     "kept": 9
    },
    "rent": {
@@ -117,8 +117,8 @@
    }
   ],
   "counts": {
-   "청약중": 2,
-   "청약예정": 24,
+   "청약중": 12,
+   "청약예정": 14,
    "발표대기": 14
   },
   "with_price": 40,
@@ -262,7 +262,7 @@
    "contract_start": "2027-01-04",
    "contract_end": "2027-01-06",
    "move_in": "2029-08",
-   "status": "청약예정",
+   "status": "청약중",
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
    "homepage": "http://yongin-raon.com",
    "phone": "15333262",
@@ -318,7 +318,7 @@
    "contract_start": "2027-01-04",
    "contract_end": "2027-01-06",
    "move_in": "2030-09",
-   "status": "청약예정",
+   "status": "청약중",
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619",
    "homepage": "https://www.starhills-yg.co.kr",
    "phone": "15447885",
@@ -382,7 +382,7 @@
    "contract_start": "2027-01-04",
    "contract_end": "2027-01-06",
    "move_in": "2027-02",
-   "status": "청약예정",
+   "status": "청약중",
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
    "homepage": "https://www.lottecastle.co.kr",
    "phone": "15518567",
@@ -460,7 +460,7 @@
    "contract_start": "2027-01-04",
    "contract_end": "2027-01-06",
    "move_in": "2029-06",
-   "status": "청약예정",
+   "status": "청약중",
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618",
    "homepage": "https://의왕역한신더휴.kr",
    "phone": "15660879",
@@ -520,7 +520,7 @@
    "contract_start": "2026-12-22",
    "contract_end": "2026-12-22",
    "move_in": "2028-06",
-   "status": "청약예정",
+   "status": "청약중",
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910315&pblancNo=2026910315",
    "homepage": "https://www.중앙하이츠구성플랫폼시티.com",
    "phone": "18991008",
@@ -580,7 +580,7 @@
    "contract_start": "2026-12-23",
    "contract_end": "2026-12-23",
    "move_in": "2031-08",
-   "status": "청약예정",
+   "status": "청약중",
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910321&pblancNo=2026910321",
    "homepage": "https://www.arkone-prugio.com",
    "phone": "15516881",
@@ -647,7 +647,7 @@
    "contract_start": "2026-12-22",
    "contract_end": "2026-12-22",
    "move_in": "2029-05",
-   "status": "청약예정",
+   "status": "청약중",
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910320&pblancNo=2026910320",
    "homepage": "https://pg2.lynn.co.kr/",
    "phone": "0316661003",
@@ -686,7 +686,7 @@
    "contract_start": "2027-01-28",
    "contract_end": "2027-01-28",
    "move_in": "2027-02",
-   "status": "청약예정",
+   "status": "청약중",
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940273&pblancNo=2026940273",
    "phone": "028738242",
    "price_cap": false,
@@ -724,7 +724,7 @@
    "contract_start": "2026-12-18",
    "contract_end": "2026-12-20",
    "move_in": "2027-09",
-   "status": "청약예정",
+   "status": "청약중",
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940272&pblancNo=2026940272",
    "homepage": "https://su-raon.com/",
    "phone": "15770021",
@@ -770,7 +770,7 @@
    "contract_start": "2026-12-18",
    "contract_end": "2026-12-18",
    "move_in": "2028-03",
-   "status": "청약예정",
+   "status": "청약중",
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940270&pblancNo=2026940270",
    "homepage": "https://세종양우내안애아스펜.com",
    "phone": "15513001",
