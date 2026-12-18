@@ -1,13 +1,13 @@
 {
-  "run_at": "2026-12-18T11:58:15+09:00",
-  "duration_sec": 1287.7,
+  "run_at": "2026-12-18T16:02:20+09:00",
+  "duration_sec": 230.1,
   "summary": {
     "total": 3102,
     "scrape_ok": true,
     "with_bjdong_code": 3101,
     "with_building_info": 3046,
     "with_official_price": 556,
-    "with_trade_price": 2880,
+    "with_trade_price": 2852,
     "rights_detail_checked": 2006,
     "rights_by_grade": {
       "safe": 733,
@@ -18,124 +18,106 @@
     },
     "collect_courts_failed": [],
     "audit_list_vs_detail": {
-      "checked": 200,
+      "checked": 0,
       "mismatched": 0
     },
     "tag_근생주의": 18,
     "tag_위반건축물": 89,
-    "tag_안전마진": 480,
+    "tag_안전마진": 454,
     "pending_enrich": 0,
     "pending_price": 1641,
     "clean_default_count": 1378,
-    "api_calls": 1253,
-    "api_retries": 0,
+    "api_calls": 6,
+    "api_retries": 2,
     "api_failures": 0,
     "blocked_endpoints": {},
-    "unreachable_hosts": {},
+    "unreachable_hosts": {
+      "apis.data.go.kr": "연결 실패 3회 연속 (ConnectTimeout)"
+    },
     "last_scrape_ok_date": "2026-12-18",
     "error_counts": {
+      "api:error": 1,
       "juso:warn": 9,
-      "building:warn": 5
+      "rights:warn": 1
     }
   },
   "errors": [
     {
-      "time": "2026-12-18T11:40:07+09:00",
+      "time": "2026-12-18T15:58:39+09:00",
+      "stage": "api",
+      "level": "error",
+      "id": null,
+      "message": "호스트 접속 불가 [apis.data.go.kr]: ConnectTimeout — 실행 서버 IP 에서 연결이 안 됨"
+    },
+    {
+      "time": "2026-12-18T15:58:39+09:00",
       "stage": "juso",
       "level": "warn",
       "id": "B000253202501300430091",
       "message": "주소 변환 실패: 경기도 안성군 죽산면 두교리 107-1"
     },
     {
-      "time": "2026-12-18T11:40:07+09:00",
-      "stage": "juso",
-      "level": "warn",
-      "id": "B250826202501300540571",
-      "message": "주소 변환 실패: 경기도 시흥시 정왕동 시화지구1868 주공아파트 203동 1층105호"
-    },
-    {
-      "time": "2026-12-18T11:40:07+09:00",
+      "time": "2026-12-18T15:58:39+09:00",
       "stage": "juso",
       "level": "warn",
       "id": "B000253202601300507281",
       "message": "주소 변환 실패: 경기도 평택시 동삭동 평택영신지구도시개발사업부지내공동주택부지1블럭 힐스테이트지제역 104동 20층2001호"
     },
     {
-      "time": "2026-12-18T11:40:07+09:00",
+      "time": "2026-12-18T15:58:39+09:00",
+      "stage": "juso",
+      "level": "warn",
+      "id": "B250826202501300540571",
+      "message": "주소 변환 실패: 경기도 시흥시 정왕동 시화지구1868 주공아파트 203동 1층105호"
+    },
+    {
+      "time": "2026-12-18T15:58:39+09:00",
       "stage": "juso",
       "level": "warn",
       "id": "B250826202501300524041",
       "message": "주소 변환 실패: 경기도 시흥시 정왕동 시화지구1868 주공아파트 218동 3층303호"
     },
     {
-      "time": "2026-12-18T11:40:07+09:00",
+      "time": "2026-12-18T15:58:39+09:00",
       "stage": "juso",
       "level": "warn",
       "id": "B214807202601300615561",
       "message": "주소 변환 실패: 경기도 고양시 일산동구 식사동 식사2구역에이2 일산자이3차 205동 10층1001호"
     },
     {
-      "time": "2026-12-18T11:40:07+09:00",
+      "time": "2026-12-18T15:58:39+09:00",
       "stage": "juso",
       "level": "warn",
       "id": "B250826202501300009561",
       "message": "주소 변환 실패: 경기도 시흥시 군자동 장현공공주택사업지구디344"
     },
     {
-      "time": "2026-12-18T11:40:26+09:00",
+      "time": "2026-12-18T15:58:39+09:00",
       "stage": "juso",
       "level": "warn",
       "id": "B000253202601300516901",
       "message": "주소 변환 실패: 경기도 평택시 동삭동 영신지구도시개발사업부지에이3블록 평택지제역자이 108동 17층1704호"
     },
     {
-      "time": "2026-12-18T11:40:33+09:00",
-      "stage": "building",
-      "level": "warn",
-      "id": "B000213202501300132431",
-      "message": "건축물대장 표제부 없음"
-    },
-    {
-      "time": "2026-12-18T11:40:56+09:00",
-      "stage": "building",
-      "level": "warn",
-      "id": "B000250202501300560451",
-      "message": "건축물대장 표제부 없음"
-    },
-    {
-      "time": "2026-12-18T11:41:06+09:00",
-      "stage": "building",
-      "level": "warn",
-      "id": "B000240202401305508961",
-      "message": "건축물대장 표제부 없음"
-    },
-    {
-      "time": "2026-12-18T11:41:20+09:00",
+      "time": "2026-12-18T15:58:39+09:00",
       "stage": "juso",
       "level": "warn",
       "id": "B000240202501305142241",
       "message": "주소 변환 실패: 인천광역시 미추홀구 문학동 문학도시개발구역5블록1로트 에스아이파크 102동 2층202호"
     },
     {
-      "time": "2026-12-18T11:41:44+09:00",
-      "stage": "building",
-      "level": "warn",
-      "id": "B000250202501300547141",
-      "message": "건축물대장 표제부 없음"
-    },
-    {
-      "time": "2026-12-18T11:42:17+09:00",
+      "time": "2026-12-18T15:58:39+09:00",
       "stage": "juso",
       "level": "warn",
       "id": "B000241202601300305981",
       "message": "주소 변환 실패: 경기도 김포시 고촌읍 신곡리 김포신곡6지구에이2블럭 캐슬앤파밀리에시티2단지 223동 12층1201호"
     },
     {
-      "time": "2026-12-18T11:42:38+09:00",
-      "stage": "building",
+      "time": "2026-12-18T16:02:19+09:00",
+      "stage": "rights",
       "level": "warn",
-      "id": "B214804202401300865431",
-      "message": "건축물대장 표제부 없음"
+      "id": null,
+      "message": "상세 조회 200건 실패 (다음 실행에서 재시도)"
     }
   ]
 }
