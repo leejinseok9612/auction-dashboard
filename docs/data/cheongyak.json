@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-24",
- "updated_at": "2026-12-24T12:34:48+09:00",
+ "updated": "2026-12-25",
+ "updated_at": "2026-12-25T12:17:34+09:00",
  "source": "한국부동산원 청약홈 분양정보 조회 서비스 (공공데이터포털)",
  "report": {
-  "since": "2026-07-27",
+  "since": "2026-07-28",
   "kinds": {
    "apt": {
-    "rows": 161,
-    "kept": 24
+    "rows": 163,
+    "kept": 27
    },
    "offi": {
-    "rows": 34,
-    "kept": 0
+    "rows": 35,
+    "kept": 1
    },
    "remndr": {
-    "rows": 153,
-    "kept": 7
+    "rows": 154,
+    "kept": 8
    },
    "rent": {
     "rows": 52,
@@ -126,11 +126,11 @@
    }
   ],
   "counts": {
-   "청약중": 5,
-   "청약예정": 15,
-   "발표대기": 13
+   "청약중": 1,
+   "청약예정": 20,
+   "발표대기": 17
   },
-  "with_price": 33,
+  "with_price": 38,
   "with_competition": 14
  },
  "subscriptions": [
@@ -188,285 +188,6 @@
     }
    ],
    "competition": {},
-   "scraped_date": "2026-12-22"
-  },
-  {
-   "id": "2026000610",
-   "pblanc_no": "2026000610",
-   "kind": "apt",
-   "name": "남한산성입구역 한신더휴 아르크엘",
-   "type": "APT · 민영",
-   "builder": "금광동4071번지가로주택정비사업조합",
-   "constructor": "한신공영(주)",
-   "region": "경기도",
-   "district": "성남시 중원구",
-   "address": "경기도 성남시 중원구 금광동 4071번지 일원",
-   "supply_count": 140,
-   "price_min": 19540,
-   "price_max": 149330,
-   "announce_date": "2026-12-11",
-   "start_date": "2026-12-21",
-   "end_date": "2026-12-24",
-   "special_date": "2026-12-21",
-   "rank1_date": "2026-12-22",
-   "rank2_date": "2026-12-24",
-   "win_date": "2026-12-31",
-   "contract_start": "2027-01-12",
-   "contract_end": "2027-01-14",
-   "move_in": "2030-05",
-   "status": "청약중",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000610&pblancNo=2026000610",
-   "homepage": "https://arc-thehue.com",
-   "phone": "16441140",
-   "price_cap": false,
-   "speculation_area": true,
-   "public_land": false,
-   "units": [
-    {
-     "type": "015.9900",
-     "area": 22.5,
-     "supply": 1,
-     "special": 0,
-     "price": 19540
-    },
-    {
-     "type": "059.9900",
-     "area": 82.5,
-     "supply": 11,
-     "special": 10,
-     "price": 116310
-    },
-    {
-     "type": "075.9900B",
-     "area": 102.19,
-     "supply": 18,
-     "special": 22,
-     "price": 126700
-    },
-    {
-     "type": "075.9900A",
-     "area": 102.7,
-     "supply": 8,
-     "special": 9,
-     "price": 129270
-    },
-    {
-     "type": "084.9900B",
-     "area": 113.8,
-     "supply": 18,
-     "special": 20,
-     "price": 140380
-    },
-    {
-     "type": "084.9900A",
-     "area": 114.5,
-     "supply": 2,
-     "special": 5,
-     "price": 138360
-    },
-    {
-     "type": "104.9900",
-     "area": 140.39,
-     "supply": 14,
-     "special": 2,
-     "price": 149330
-    }
-   ],
-   "competition": {
-    "15㎡ 1순위": 21.0,
-    "84A㎡ 1순위": 16.0,
-    "75A㎡ 1순위": 10.12,
-    "75B㎡ 1순위": 7.61,
-    "59㎡ 1순위": 7.0,
-    "84B㎡ 1순위": 2.5,
-    "104㎡ 1순위": 1.73
-   },
-   "scraped_date": "2026-12-22"
-  },
-  {
-   "id": "2026000646",
-   "pblanc_no": "2026000646",
-   "kind": "apt",
-   "name": "힐스테이트 고덕엘리스트 A35BL",
-   "type": "APT · 국민",
-   "builder": "한국토지주택공사 경기남부지역본부,현대건설(주),금호건설주식회사,계룡건설산업(주),(주)다원앤컴퍼니,에스씨건설(주)",
-   "constructor": "현대건설 주식회사, 금호건설 주식회사, 계룡건설산업 주식회사, 주식회사 다원앤컴퍼니, 에스씨건설 주식회사",
-   "region": "경기도",
-   "district": "평택시",
-   "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구  A35BL)",
-   "supply_count": 753,
-   "price_min": 57261,
-   "price_max": 57936,
-   "announce_date": "2026-12-17",
-   "start_date": "2026-12-22",
-   "end_date": "2026-12-24",
-   "special_date": "2026-12-22",
-   "rank1_date": "2026-12-23",
-   "rank2_date": "2026-12-24",
-   "win_date": "2027-01-04",
-   "contract_start": "2027-02-15",
-   "contract_end": "2027-02-18",
-   "move_in": "2030-06",
-   "status": "청약중",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000646&pblancNo=2026000646",
-   "homepage": "https://hillstate.co.kr/s/gd",
-   "phone": "03180299099",
-   "price_cap": true,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "084.9700A",
-     "area": 109.6825,
-     "supply": 127,
-     "special": 388,
-     "price": 57936
-    },
-    {
-     "type": "084.9700B",
-     "area": 109.9725,
-     "supply": 41,
-     "special": 118,
-     "price": 57261
-    },
-    {
-     "type": "084.9700C",
-     "area": 110.0425,
-     "supply": 21,
-     "special": 58,
-     "price": 57267
-    }
-   ],
-   "competition": {
-    "84A㎡ 1순위": 0.27,
-    "84C㎡ 1순위": 0.13,
-    "84B㎡ 1순위": 0.05
-   },
-   "competition_note": "전 주택형 미달 (신청자가 공급 세대수보다 적음)",
-   "scraped_date": "2026-12-22"
-  },
-  {
-   "id": "2026000645",
-   "pblanc_no": "2026000645",
-   "kind": "apt",
-   "name": "힐스테이트 고덕엘리스트 A34BL",
-   "type": "APT · 국민",
-   "builder": "한국토지주택공사 경기남부지역본부,현대건설(주),금호건설주식회사,계룡건설산업(주),(주)다원앤컴퍼니,에스씨건설(주)",
-   "constructor": "현대건설(주), 금호건설 주식회사, 계룡건설산업(주), (주)다원앤컴퍼니, 에스씨건설(주)",
-   "region": "경기도",
-   "district": "평택시",
-   "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕구제화계획지구 34BL)",
-   "supply_count": 679,
-   "price_min": 44725,
-   "price_max": 45398,
-   "announce_date": "2026-12-17",
-   "start_date": "2026-12-22",
-   "end_date": "2026-12-24",
-   "special_date": "2026-12-22",
-   "rank1_date": "2026-12-23",
-   "rank2_date": "2026-12-24",
-   "win_date": "2027-01-05",
-   "contract_start": "2027-02-15",
-   "contract_end": "2027-02-18",
-   "move_in": "2030-06",
-   "status": "청약중",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000645&pblancNo=2026000645",
-   "homepage": "https://hillstate.co.kr/s/gd",
-   "phone": "03180299099",
-   "price_cap": true,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "058.1400A",
-     "area": 81.0218,
-     "supply": 116,
-     "special": 330,
-     "price": 45398
-    },
-    {
-     "type": "058.1600C",
-     "area": 81.1276,
-     "supply": 29,
-     "special": 75,
-     "price": 44725
-    },
-    {
-     "type": "058.4900B",
-     "area": 81.5628,
-     "supply": 37,
-     "special": 92,
-     "price": 44989
-    }
-   ],
-   "competition": {
-    "58A㎡ 1순위": 0.14,
-    "58B㎡ 1순위": 0.05,
-    "58C㎡ 1순위": 0.03
-   },
-   "competition_note": "전 주택형 미달 (신청자가 공급 세대수보다 적음)",
-   "scraped_date": "2026-12-22"
-  },
-  {
-   "id": "2026000640",
-   "pblanc_no": "2026000640",
-   "kind": "apt",
-   "name": "힐스테이트 고덕엘리스트 A31BL",
-   "type": "APT · 국민",
-   "builder": "한국토지주택공사 경기남부지역본부,현대건설(주),금호건설주식회사,계룡건설산업(주),(주)다원앤컴퍼니,에스씨건설(주)",
-   "constructor": "현대건설(주), 금호건설 주식회사, 계룡건설산업(주), (주)다원앤컴퍼니, 에스씨건설(주)",
-   "region": "경기도",
-   "district": "평택시",
-   "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구 A31BL)",
-   "supply_count": 690,
-   "price_min": 56578,
-   "price_max": 57146,
-   "announce_date": "2026-12-17",
-   "start_date": "2026-12-22",
-   "end_date": "2026-12-24",
-   "special_date": "2026-12-22",
-   "rank1_date": "2026-12-23",
-   "rank2_date": "2026-12-24",
-   "win_date": "2027-01-06",
-   "contract_start": "2027-02-15",
-   "contract_end": "2027-02-18",
-   "move_in": "2029-07",
-   "status": "청약중",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000640&pblancNo=2026000640",
-   "homepage": "https://hillstate.co.kr/s/gd",
-   "phone": "03180299099",
-   "price_cap": true,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "084.9700A",
-     "area": 110.7078,
-     "supply": 116,
-     "special": 346,
-     "price": 57146
-    },
-    {
-     "type": "084.9700B",
-     "area": 111.1178,
-     "supply": 36,
-     "special": 117,
-     "price": 56578
-    },
-    {
-     "type": "084.9700C",
-     "area": 111.1278,
-     "supply": 27,
-     "special": 48,
-     "price": 56657
-    }
-   ],
-   "competition": {
-    "84A㎡ 1순위": 0.06,
-    "84C㎡ 1순위": 0.04,
-    "84B㎡ 1순위": 0.03
-   },
-   "competition_note": "전 주택형 미달 (신청자가 공급 세대수보다 적음)",
    "scraped_date": "2026-12-22"
   },
   {
@@ -1162,6 +883,92 @@
    "scraped_date": "2026-12-22"
   },
   {
+   "id": "2026950104",
+   "pblanc_no": "2026950104",
+   "kind": "offi",
+   "name": "선유 노블레르",
+   "type": "오피스텔",
+   "builder": "노블레르",
+   "region": "서울특별시",
+   "district": "영등포구",
+   "address": "서울특별시 영등포구 양평동6가 2-1",
+   "supply_count": 6,
+   "price_min": 59670,
+   "price_max": 59670,
+   "announce_date": "2026-12-24",
+   "start_date": "2026-12-29",
+   "end_date": "2027-01-05",
+   "win_date": "2027-01-08",
+   "contract_start": "2027-01-11",
+   "contract_end": "2027-01-13",
+   "move_in": "2027-01",
+   "status": "청약예정",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950104&pblancNo=2026950104&houseSecd=02",
+   "homepage": "https://www.선유노블레르.com",
+   "phone": "16681252",
+   "price_cap": false,
+   "speculation_area": false,
+   "public_land": false,
+   "units": [
+    {
+     "type": "A",
+     "area": 49.37,
+     "supply": 6,
+     "special": 0,
+     "price": 59670
+    }
+   ],
+   "competition": {},
+   "scraped_date": "2026-12-25"
+  },
+  {
+   "id": "2026930054",
+   "pblanc_no": "2026930054",
+   "kind": "remndr",
+   "name": "동작 보라매역 프리센트",
+   "type": "APT 무순위·잔여세대",
+   "builder": "대신자산신탁 주식회사",
+   "region": "서울특별시",
+   "district": "동작구",
+   "address": "서울특별시 동작구 신대방동 377-1",
+   "supply_count": 2,
+   "price_min": 66100,
+   "price_max": 68700,
+   "announce_date": "2026-12-24",
+   "start_date": "2026-12-29",
+   "end_date": "2026-12-30",
+   "special_date": "2026-12-29",
+   "win_date": "2027-01-05",
+   "contract_start": "2027-01-19",
+   "contract_end": "2027-01-21",
+   "move_in": "2027-01",
+   "status": "청약예정",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930054&pblancNo=2026930054",
+   "homepage": "https://pricent.co.kr/",
+   "phone": "15774830",
+   "price_cap": false,
+   "speculation_area": false,
+   "public_land": false,
+   "units": [
+    {
+     "type": "042.7600C",
+     "area": 69.867,
+     "supply": 1,
+     "special": 0,
+     "price": 66100
+    },
+    {
+     "type": "043.2110D",
+     "area": 70.6039,
+     "supply": 0,
+     "special": 1,
+     "price": 68700
+    }
+   ],
+   "competition": {},
+   "scraped_date": "2026-12-25"
+  },
+  {
    "id": "2026000613",
    "pblanc_no": "2026000613",
    "kind": "apt",
@@ -1254,6 +1061,246 @@
    "scraped_date": "2026-12-22"
   },
   {
+   "id": "2026000652",
+   "pblanc_no": "2026000652",
+   "kind": "apt",
+   "name": "서대문포레스트힐 중앙하이츠",
+   "type": "APT · 민영",
+   "builder": "홍은동322의1일원 가로주택정비사업조합",
+   "constructor": "씨에이이앤씨 주식회사",
+   "region": "서울특별시",
+   "district": "서대문구",
+   "address": "서울특별시 서대문구 홍은동 322-1 일원",
+   "supply_count": 77,
+   "price_min": 53900,
+   "price_max": 156200,
+   "announce_date": "2026-12-24",
+   "start_date": "2027-01-04",
+   "end_date": "2027-01-07",
+   "special_date": "2027-01-04",
+   "rank1_date": "2027-01-05",
+   "rank2_date": "2027-01-07",
+   "win_date": "2027-01-13",
+   "contract_start": "2027-01-25",
+   "contract_end": "2027-01-27",
+   "move_in": "2029-05",
+   "status": "청약예정",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000652&pblancNo=2026000652",
+   "homepage": "https://www.서대문포레스트힐중앙하이츠.com",
+   "phone": "18996730",
+   "price_cap": false,
+   "speculation_area": true,
+   "public_land": false,
+   "units": [
+    {
+     "type": "036.8514G",
+     "area": 46.7026,
+     "supply": 2,
+     "special": 0,
+     "price": 53900
+    },
+    {
+     "type": "059.9569A",
+     "area": 75.2933,
+     "supply": 12,
+     "special": 16,
+     "price": 99600
+    },
+    {
+     "type": "061.3222B",
+     "area": 76.6617,
+     "supply": 3,
+     "special": 5,
+     "price": 94500
+    },
+    {
+     "type": "073.0211D",
+     "area": 90.9406,
+     "supply": 2,
+     "special": 3,
+     "price": 112200
+    },
+    {
+     "type": "073.1482H",
+     "area": 91.0863,
+     "supply": 2,
+     "special": 1,
+     "price": 117100
+    },
+    {
+     "type": "073.0879C",
+     "area": 91.2233,
+     "supply": 2,
+     "special": 1,
+     "price": 115600
+    },
+    {
+     "type": "073.0879P",
+     "area": 91.2233,
+     "supply": 2,
+     "special": 0,
+     "price": 135400
+    },
+    {
+     "type": "079.0764F",
+     "area": 98.2581,
+     "supply": 3,
+     "special": 4,
+     "price": 115100
+    },
+    {
+     "type": "079.0764P",
+     "area": 98.2581,
+     "supply": 1,
+     "special": 0,
+     "price": 138700
+    },
+    {
+     "type": "084.9768E",
+     "area": 105.2847,
+     "supply": 4,
+     "special": 12,
+     "price": 129700
+    },
+    {
+     "type": "084.9768P",
+     "area": 105.2847,
+     "supply": 2,
+     "special": 0,
+     "price": 156200
+    }
+   ],
+   "competition": {},
+   "scraped_date": "2026-12-25"
+  },
+  {
+   "id": "2026000608",
+   "pblanc_no": "2026000608",
+   "kind": "apt",
+   "name": "디에이치 반포124",
+   "type": "APT · 민영",
+   "builder": "반포주공1단지주택재건축정비사업조합",
+   "constructor": "현대건설(주)",
+   "region": "서울특별시",
+   "district": "서초구",
+   "address": "서울특별시 서초구 반포동 810번지 일대",
+   "supply_count": 1801,
+   "price_min": 244760,
+   "price_max": 480780,
+   "announce_date": "2026-12-24",
+   "start_date": "2027-01-04",
+   "end_date": "2027-01-07",
+   "special_date": "2027-01-04",
+   "rank1_date": "2027-01-05",
+   "rank2_date": "2027-01-07",
+   "win_date": "2027-01-13",
+   "contract_start": "2027-01-30",
+   "contract_end": "2027-02-13",
+   "move_in": "2027-12",
+   "status": "청약예정",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608",
+   "homepage": "https://the-h-banpo124.com",
+   "phone": "0266776080",
+   "price_cap": true,
+   "speculation_area": true,
+   "public_land": false,
+   "units": [
+    {
+     "type": "059.9900B",
+     "area": 81.34,
+     "supply": 68,
+     "special": 86,
+     "price": 245780
+    },
+    {
+     "type": "059.9800A",
+     "area": 81.41,
+     "supply": 55,
+     "special": 70,
+     "price": 244760
+    },
+    {
+     "type": "080.7200A",
+     "area": 107.97,
+     "supply": 3,
+     "special": 2,
+     "price": 321360
+    },
+    {
+     "type": "080.6200B",
+     "area": 108.39,
+     "supply": 9,
+     "special": 9,
+     "price": 319330
+    },
+    {
+     "type": "084.9800A",
+     "area": 113.07,
+     "supply": 231,
+     "special": 281,
+     "price": 346790
+    },
+    {
+     "type": "084.9600C",
+     "area": 114.18,
+     "supply": 13,
+     "special": 12,
+     "price": 345020
+    },
+    {
+     "type": "084.9900B",
+     "area": 114.5,
+     "supply": 368,
+     "special": 453,
+     "price": 347710
+    },
+    {
+     "type": "099.9800A",
+     "area": 133.33,
+     "supply": 71,
+     "special": 10,
+     "price": 400900
+    },
+    {
+     "type": "114.9200A",
+     "area": 152.14,
+     "supply": 8,
+     "special": 0,
+     "price": 429870
+    },
+    {
+     "type": "114.9800C",
+     "area": 153.86,
+     "supply": 4,
+     "special": 0,
+     "price": 423110
+    },
+    {
+     "type": "114.9700B",
+     "area": 154.7,
+     "supply": 26,
+     "special": 5,
+     "price": 453460
+    },
+    {
+     "type": "130.8900C",
+     "area": 173.83,
+     "supply": 5,
+     "special": 0,
+     "price": 472820
+    },
+    {
+     "type": "130.9600A",
+     "area": 173.86,
+     "supply": 10,
+     "special": 2,
+     "price": 480780
+    }
+   ],
+   "competition": {},
+   "scraped_date": "2026-12-25"
+  },
+  {
    "id": "2026000651",
    "pblanc_no": "2026000651",
    "kind": "apt",
@@ -1315,6 +1362,63 @@
    ],
    "competition": {},
    "scraped_date": "2026-12-24"
+  },
+  {
+   "id": "2026000534",
+   "pblanc_no": "2026000534",
+   "kind": "apt",
+   "name": "천안역 파크드림 리센트",
+   "type": "APT · 민영",
+   "builder": "주식회사 성산개발",
+   "constructor": "에이치에스화성(주)",
+   "region": "충청남도",
+   "district": "천안시 서북구",
+   "address": "충청남도 천안시 서북구 성정동 212-1번지 일원",
+   "supply_count": 267,
+   "price_min": 59000,
+   "price_max": 60000,
+   "announce_date": "2026-12-24",
+   "start_date": "2027-01-18",
+   "end_date": "2027-01-20",
+   "special_date": "2027-01-18",
+   "rank1_date": "2027-01-19",
+   "rank2_date": "2027-01-20",
+   "win_date": "2027-01-26",
+   "contract_start": "2027-02-11",
+   "contract_end": "2027-02-13",
+   "move_in": "2028-11",
+   "status": "청약예정",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000534&pblancNo=2026000534",
+   "homepage": "https://www.licent-parkdream.com/",
+   "phone": "15333015",
+   "price_cap": false,
+   "speculation_area": false,
+   "public_land": false,
+   "units": [
+    {
+     "type": "084.7610C",
+     "area": 119.942,
+     "supply": 19,
+     "special": 24,
+     "price": 60000
+    },
+    {
+     "type": "084.9840A",
+     "area": 120.257,
+     "supply": 75,
+     "special": 79,
+     "price": 59000
+    },
+    {
+     "type": "084.9950B",
+     "area": 120.273,
+     "supply": 28,
+     "special": 42,
+     "price": 59000
+    }
+   ],
+   "competition": {},
+   "scraped_date": "2026-12-25"
   },
   {
    "id": "2026000621",
@@ -1737,6 +1841,99 @@
    "scraped_date": "2026-12-22"
   },
   {
+   "id": "2026000610",
+   "pblanc_no": "2026000610",
+   "kind": "apt",
+   "name": "남한산성입구역 한신더휴 아르크엘",
+   "type": "APT · 민영",
+   "builder": "금광동4071번지가로주택정비사업조합",
+   "constructor": "한신공영(주)",
+   "region": "경기도",
+   "district": "성남시 중원구",
+   "address": "경기도 성남시 중원구 금광동 4071번지 일원",
+   "supply_count": 140,
+   "price_min": 19540,
+   "price_max": 149330,
+   "announce_date": "2026-12-11",
+   "start_date": "2026-12-21",
+   "end_date": "2026-12-24",
+   "special_date": "2026-12-21",
+   "rank1_date": "2026-12-22",
+   "rank2_date": "2026-12-24",
+   "win_date": "2026-12-31",
+   "contract_start": "2027-01-12",
+   "contract_end": "2027-01-14",
+   "move_in": "2030-05",
+   "status": "발표대기",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000610&pblancNo=2026000610",
+   "homepage": "https://arc-thehue.com",
+   "phone": "16441140",
+   "price_cap": false,
+   "speculation_area": true,
+   "public_land": false,
+   "units": [
+    {
+     "type": "015.9900",
+     "area": 22.5,
+     "supply": 1,
+     "special": 0,
+     "price": 19540
+    },
+    {
+     "type": "059.9900",
+     "area": 82.5,
+     "supply": 11,
+     "special": 10,
+     "price": 116310
+    },
+    {
+     "type": "075.9900B",
+     "area": 102.19,
+     "supply": 18,
+     "special": 22,
+     "price": 126700
+    },
+    {
+     "type": "075.9900A",
+     "area": 102.7,
+     "supply": 8,
+     "special": 9,
+     "price": 129270
+    },
+    {
+     "type": "084.9900B",
+     "area": 113.8,
+     "supply": 18,
+     "special": 20,
+     "price": 140380
+    },
+    {
+     "type": "084.9900A",
+     "area": 114.5,
+     "supply": 2,
+     "special": 5,
+     "price": 138360
+    },
+    {
+     "type": "104.9900",
+     "area": 140.39,
+     "supply": 14,
+     "special": 2,
+     "price": 149330
+    }
+   ],
+   "competition": {
+    "15㎡ 1순위": 21.0,
+    "84A㎡ 1순위": 16.0,
+    "75A㎡ 1순위": 10.12,
+    "75B㎡ 1순위": 7.61,
+    "59㎡ 1순위": 7.0,
+    "84B㎡ 1순위": 2.5,
+    "104㎡ 1순위": 1.73
+   },
+   "scraped_date": "2026-12-22"
+  },
+  {
    "id": "2026000609",
    "pblanc_no": "2026000609",
    "kind": "apt",
@@ -1987,6 +2184,192 @@
    },
    "competition_note": "전 주택형 미달 (신청자가 공급 세대수보다 적음)",
    "scraped_date": "2026-12-16"
+  },
+  {
+   "id": "2026000646",
+   "pblanc_no": "2026000646",
+   "kind": "apt",
+   "name": "힐스테이트 고덕엘리스트 A35BL",
+   "type": "APT · 국민",
+   "builder": "한국토지주택공사 경기남부지역본부,현대건설(주),금호건설주식회사,계룡건설산업(주),(주)다원앤컴퍼니,에스씨건설(주)",
+   "constructor": "현대건설 주식회사, 금호건설 주식회사, 계룡건설산업 주식회사, 주식회사 다원앤컴퍼니, 에스씨건설 주식회사",
+   "region": "경기도",
+   "district": "평택시",
+   "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구  A35BL)",
+   "supply_count": 753,
+   "price_min": 57261,
+   "price_max": 57936,
+   "announce_date": "2026-12-17",
+   "start_date": "2026-12-22",
+   "end_date": "2026-12-24",
+   "special_date": "2026-12-22",
+   "rank1_date": "2026-12-23",
+   "rank2_date": "2026-12-24",
+   "win_date": "2027-01-04",
+   "contract_start": "2027-02-15",
+   "contract_end": "2027-02-18",
+   "move_in": "2030-06",
+   "status": "발표대기",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000646&pblancNo=2026000646",
+   "homepage": "https://hillstate.co.kr/s/gd",
+   "phone": "03180299099",
+   "price_cap": true,
+   "speculation_area": false,
+   "public_land": false,
+   "units": [
+    {
+     "type": "084.9700A",
+     "area": 109.6825,
+     "supply": 127,
+     "special": 388,
+     "price": 57936
+    },
+    {
+     "type": "084.9700B",
+     "area": 109.9725,
+     "supply": 41,
+     "special": 118,
+     "price": 57261
+    },
+    {
+     "type": "084.9700C",
+     "area": 110.0425,
+     "supply": 21,
+     "special": 58,
+     "price": 57267
+    }
+   ],
+   "competition": {
+    "84A㎡ 1순위": 0.27,
+    "84C㎡ 1순위": 0.13,
+    "84B㎡ 1순위": 0.05
+   },
+   "competition_note": "전 주택형 미달 (신청자가 공급 세대수보다 적음)",
+   "scraped_date": "2026-12-22"
+  },
+  {
+   "id": "2026000645",
+   "pblanc_no": "2026000645",
+   "kind": "apt",
+   "name": "힐스테이트 고덕엘리스트 A34BL",
+   "type": "APT · 국민",
+   "builder": "한국토지주택공사 경기남부지역본부,현대건설(주),금호건설주식회사,계룡건설산업(주),(주)다원앤컴퍼니,에스씨건설(주)",
+   "constructor": "현대건설(주), 금호건설 주식회사, 계룡건설산업(주), (주)다원앤컴퍼니, 에스씨건설(주)",
+   "region": "경기도",
+   "district": "평택시",
+   "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕구제화계획지구 34BL)",
+   "supply_count": 679,
+   "price_min": 44725,
+   "price_max": 45398,
+   "announce_date": "2026-12-17",
+   "start_date": "2026-12-22",
+   "end_date": "2026-12-24",
+   "special_date": "2026-12-22",
+   "rank1_date": "2026-12-23",
+   "rank2_date": "2026-12-24",
+   "win_date": "2027-01-05",
+   "contract_start": "2027-02-15",
+   "contract_end": "2027-02-18",
+   "move_in": "2030-06",
+   "status": "발표대기",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000645&pblancNo=2026000645",
+   "homepage": "https://hillstate.co.kr/s/gd",
+   "phone": "03180299099",
+   "price_cap": true,
+   "speculation_area": false,
+   "public_land": false,
+   "units": [
+    {
+     "type": "058.1400A",
+     "area": 81.0218,
+     "supply": 116,
+     "special": 330,
+     "price": 45398
+    },
+    {
+     "type": "058.1600C",
+     "area": 81.1276,
+     "supply": 29,
+     "special": 75,
+     "price": 44725
+    },
+    {
+     "type": "058.4900B",
+     "area": 81.5628,
+     "supply": 37,
+     "special": 92,
+     "price": 44989
+    }
+   ],
+   "competition": {
+    "58A㎡ 1순위": 0.14,
+    "58B㎡ 1순위": 0.05,
+    "58C㎡ 1순위": 0.03
+   },
+   "competition_note": "전 주택형 미달 (신청자가 공급 세대수보다 적음)",
+   "scraped_date": "2026-12-22"
+  },
+  {
+   "id": "2026000640",
+   "pblanc_no": "2026000640",
+   "kind": "apt",
+   "name": "힐스테이트 고덕엘리스트 A31BL",
+   "type": "APT · 국민",
+   "builder": "한국토지주택공사 경기남부지역본부,현대건설(주),금호건설주식회사,계룡건설산업(주),(주)다원앤컴퍼니,에스씨건설(주)",
+   "constructor": "현대건설(주), 금호건설 주식회사, 계룡건설산업(주), (주)다원앤컴퍼니, 에스씨건설(주)",
+   "region": "경기도",
+   "district": "평택시",
+   "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구 A31BL)",
+   "supply_count": 690,
+   "price_min": 56578,
+   "price_max": 57146,
+   "announce_date": "2026-12-17",
+   "start_date": "2026-12-22",
+   "end_date": "2026-12-24",
+   "special_date": "2026-12-22",
+   "rank1_date": "2026-12-23",
+   "rank2_date": "2026-12-24",
+   "win_date": "2027-01-06",
+   "contract_start": "2027-02-15",
+   "contract_end": "2027-02-18",
+   "move_in": "2029-07",
+   "status": "발표대기",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000640&pblancNo=2026000640",
+   "homepage": "https://hillstate.co.kr/s/gd",
+   "phone": "03180299099",
+   "price_cap": true,
+   "speculation_area": false,
+   "public_land": false,
+   "units": [
+    {
+     "type": "084.9700A",
+     "area": 110.7078,
+     "supply": 116,
+     "special": 346,
+     "price": 57146
+    },
+    {
+     "type": "084.9700B",
+     "area": 111.1178,
+     "supply": 36,
+     "special": 117,
+     "price": 56578
+    },
+    {
+     "type": "084.9700C",
+     "area": 111.1278,
+     "supply": 27,
+     "special": 48,
+     "price": 56657
+    }
+   ],
+   "competition": {
+    "84A㎡ 1순위": 0.06,
+    "84C㎡ 1순위": 0.04,
+    "84B㎡ 1순위": 0.03
+   },
+   "competition_note": "전 주택형 미달 (신청자가 공급 세대수보다 적음)",
+   "scraped_date": "2026-12-22"
   },
   {
    "id": "2026910324",
