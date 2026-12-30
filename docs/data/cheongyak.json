@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-29",
- "updated_at": "2026-12-29T13:48:14+09:00",
+ "updated": "2026-12-30",
+ "updated_at": "2026-12-30T12:38:05+09:00",
  "source": "한국부동산원 청약홈 분양정보 조회 서비스 (공공데이터포털)",
  "report": {
-  "since": "2026-08-01",
+  "since": "2026-08-02",
   "kinds": {
    "apt": {
     "rows": 161,
-    "kept": 28
+    "kept": 27
    },
    "offi": {
     "rows": 34,
@@ -15,7 +15,7 @@
    },
    "remndr": {
     "rows": 146,
-    "kept": 9
+    "kept": 8
    },
    "rent": {
     "rows": 52,
@@ -23,7 +23,7 @@
    },
    "opt": {
     "rows": 264,
-    "kept": 1
+    "kept": 0
    }
   },
   "errors": [],
@@ -128,10 +128,10 @@
   "counts": {
    "청약중": 11,
    "청약예정": 8,
-   "발표대기": 20
+   "발표대기": 17
   },
-  "with_price": 39,
-  "with_competition": 16
+  "with_price": 36,
+  "with_competition": 20
  },
  "subscriptions": [
   {
@@ -286,7 +286,10 @@
      "price": 35100
     }
    ],
-   "competition": {},
+   "competition": {
+    "49㎡ 1순위": 0.07
+   },
+   "competition_note": "전 주택형 미달 (신청자가 공급 세대수보다 적음)",
    "scraped_date": "2026-12-22"
   },
   {
@@ -364,7 +367,13 @@
      "price": 56300
     }
    ],
-   "competition": {},
+   "competition": {
+    "98T㎡ 1순위": 106.0,
+    "84C㎡ 1순위": 59.12,
+    "84B㎡ 1순위": 24.85,
+    "93T㎡ 1순위": 24.0,
+    "84A㎡ 1순위": 22.09
+   },
    "scraped_date": "2026-12-22"
   },
   {
@@ -435,7 +444,14 @@
      "price": 78078
     }
    ],
-   "competition": {},
+   "competition": {
+    "84C㎡ 1순위": 0.05,
+    "84B㎡ 1순위": 0.02,
+    "84A㎡ 1순위": 0.01,
+    "107A㎡ 1순위": 0.01,
+    "84D㎡ 1순위": 0.0
+   },
+   "competition_note": "전 주택형 미달 (신청자가 공급 세대수보다 적음)",
    "scraped_date": "2026-12-22"
   },
   {
@@ -485,7 +501,11 @@
      "price": 55300
     }
    ],
-   "competition": {},
+   "competition": {
+    "59A㎡ 1순위": 0.32,
+    "59B㎡ 1순위": 0.03
+   },
+   "competition_note": "전 주택형 미달 (신청자가 공급 세대수보다 적음)",
    "scraped_date": "2026-12-22"
   },
   {
@@ -542,7 +562,12 @@
      "price": 59940
     }
    ],
-   "competition": {},
+   "competition": {
+    "84A㎡ 1순위": 0.1,
+    "84B㎡ 1순위": 0.04,
+    "84C㎡ 1순위": 0.02
+   },
+   "competition_note": "전 주택형 미달 (신청자가 공급 세대수보다 적음)",
    "scraped_date": "2026-12-22"
   },
   {
@@ -670,7 +695,12 @@
      "price": 69980
     }
    ],
-   "competition": {},
+   "competition": {
+    "84B㎡ 1순위": 0.32,
+    "84A㎡ 1순위": 0.19,
+    "84C㎡ 1순위": 0.12
+   },
+   "competition_note": "전 주택형 미달 (신청자가 공급 세대수보다 적음)",
    "scraped_date": "2026-12-22"
   },
   {
@@ -1593,66 +1623,6 @@
    "scraped_date": "2026-12-22"
   },
   {
-   "id": "2026000635",
-   "pblanc_no": "2026000635",
-   "kind": "apt",
-   "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
-   "type": "APT · 민영",
-   "builder": "신극동아파트 가로주택정비사업조합",
-   "constructor": "에이치엘디앤아이한라 주식회사",
-   "region": "경기도",
-   "district": "시흥시",
-   "address": "경기도 시흥시 은행동 289-31번지 일원",
-   "supply_count": 3,
-   "price_min": 30977,
-   "price_max": 44600,
-   "announce_date": "2026-12-11",
-   "start_date": "2026-12-21",
-   "end_date": "2026-12-22",
-   "rank1_date": "2026-12-21",
-   "rank2_date": "2026-12-22",
-   "win_date": "2026-12-29",
-   "contract_start": "2027-01-09",
-   "contract_end": "2027-01-11",
-   "move_in": "2027-01",
-   "status": "발표대기",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000635&pblancNo=2026000635",
-   "homepage": "http://efete-eungye.com/",
-   "phone": "0313184998",
-   "price_cap": false,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "039.1570",
-     "area": 54.899,
-     "supply": 1,
-     "special": 0,
-     "price": 30977
-    },
-    {
-     "type": "048.8190",
-     "area": 68.714,
-     "supply": 1,
-     "special": 0,
-     "price": 36500
-    },
-    {
-     "type": "059.0050B",
-     "area": 83.546,
-     "supply": 1,
-     "special": 0,
-     "price": 44600
-    }
-   ],
-   "competition": {
-    "59B㎡ 1순위": 15.0,
-    "39㎡ 1순위": 6.0,
-    "48㎡ 1순위": 4.0
-   },
-   "scraped_date": "2026-12-22"
-  },
-  {
    "id": "2026000629",
    "pblanc_no": "2026000629",
    "kind": "apt",
@@ -2287,116 +2257,6 @@
     "84B㎡ 1순위": 0.03
    },
    "competition_note": "전 주택형 미달 (신청자가 공급 세대수보다 적음)",
-   "scraped_date": "2026-12-22"
-  },
-  {
-   "id": "2026910323",
-   "pblanc_no": "2026910323",
-   "kind": "remndr",
-   "name": "동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차)",
-   "type": "APT 무순위·잔여세대",
-   "builder": "(주)금강주택",
-   "region": "경기도",
-   "district": "화성시 동탄구",
-   "address": "경기도 화성시 동탄구 동탄신리천로8길 46, 동탄신도시 금강펜테리움 6차 센트럴파크",
-   "supply_count": 7,
-   "price_min": 46960,
-   "price_max": 54820,
-   "announce_date": "2026-12-18",
-   "start_date": "2026-12-23",
-   "end_date": "2026-12-23",
-   "win_date": "2026-12-29",
-   "contract_start": "2027-01-11",
-   "contract_end": "2027-01-12",
-   "move_in": "2027-02",
-   "status": "발표대기",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910323&pblancNo=2026910323",
-   "homepage": "https://blog.naver.com/kkvista",
-   "phone": "0234687746",
-   "price_cap": false,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "084.7576A",
-     "area": 84.7576,
-     "supply": 2,
-     "special": 0,
-     "price": 46960
-    },
-    {
-     "type": "084.9856B",
-     "area": 84.9856,
-     "supply": 4,
-     "special": 0,
-     "price": 49180
-    },
-    {
-     "type": "100.8334A",
-     "area": 100.8334,
-     "supply": 1,
-     "special": 0,
-     "price": 54820
-    }
-   ],
-   "competition": {
-    "84B㎡": 1042.0,
-    "84A㎡": 708.5,
-    "100A㎡": 504.0
-   },
-   "scraped_date": "2026-12-22"
-  },
-  {
-   "id": "2026940275",
-   "pblanc_no": "2026940275",
-   "kind": "opt",
-   "name": "고촌센트럴자이(15차)",
-   "type": "APT 임의공급",
-   "builder": "(주)일레븐건설",
-   "region": "경기도",
-   "district": "김포시",
-   "address": "경기도 김포시 고촌읍 신곡리 김포신곡6지구 도시개발사업구역 A3BL",
-   "supply_count": 9,
-   "price_min": 74520,
-   "price_max": 93780,
-   "announce_date": "2026-12-21",
-   "start_date": "2026-12-23",
-   "end_date": "2026-12-23",
-   "win_date": "2026-12-29",
-   "contract_start": "2026-12-31",
-   "contract_end": "2026-12-31",
-   "move_in": "2027-08",
-   "status": "발표대기",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940275&pblancNo=2026940275",
-   "homepage": "https://www.xi.co.kr/kps",
-   "phone": "16443318",
-   "price_cap": false,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "084.3506B",
-     "area": 84.3506,
-     "supply": 3,
-     "special": 0,
-     "price": 74520
-    },
-    {
-     "type": "084.9109A",
-     "area": 84.9109,
-     "supply": 4,
-     "special": 0,
-     "price": 75840
-    },
-    {
-     "type": "105.9852",
-     "area": 105.9852,
-     "supply": 2,
-     "special": 0,
-     "price": 93780
-    }
-   ],
-   "competition": {},
    "scraped_date": "2026-12-22"
   },
   {
