@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-31",
- "updated_at": "2026-12-31T12:47:34+09:00",
+ "updated": "2027-01-01",
+ "updated_at": "2027-01-01T12:54:56+09:00",
  "source": "한국부동산원 청약홈 분양정보 조회 서비스 (공공데이터포털)",
  "report": {
-  "since": "2026-08-03",
+  "since": "2026-08-04",
   "kinds": {
    "apt": {
     "rows": 165,
-    "kept": 26
+    "kept": 24
    },
    "offi": {
     "rows": 34,
@@ -15,11 +15,11 @@
    },
    "remndr": {
     "rows": 147,
-    "kept": 9
+    "kept": 7
    },
    "rent": {
-    "rows": 52,
-    "kept": 0
+    "rows": 53,
+    "kept": 1
    },
    "opt": {
     "rows": 264,
@@ -80,11 +80,11 @@
   ],
   "cmpet_samples": [
    {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△52)",
     "HOUSE_MANAGE_NO": "2026000646",
     "HOUSE_TY": "084.9700A",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "01",
     "PBLANC_NO": "2026000646",
     "REQ_CNT": "68",
@@ -92,14 +92,14 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 1,
     "SUPLY_HSHLDCO": 401,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
    },
    {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△294)",
     "HOUSE_MANAGE_NO": "2026000646",
     "HOUSE_TY": "084.9700A",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "01",
     "PBLANC_NO": "2026000646",
     "REQ_CNT": "12",
@@ -107,7 +107,7 @@
     "RESIDE_SENM": "기타지역",
     "SUBSCRPT_RANK_CODE": 1,
     "SUPLY_HSHLDCO": 401,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
    },
    {
     "AVRG_SCORE": null,
@@ -126,12 +126,12 @@
    }
   ],
   "counts": {
-   "청약중": 4,
-   "청약예정": 12,
-   "발표대기": 20
+   "청약중": 3,
+   "청약예정": 13,
+   "발표대기": 17
   },
-  "with_price": 36,
-  "with_competition": 16
+  "with_price": 33,
+  "with_competition": 12
  },
  "subscriptions": [
   {
@@ -188,84 +188,6 @@
     }
    ],
    "competition": {},
-   "scraped_date": "2026-12-22"
-  },
-  {
-   "id": "2026000569",
-   "pblanc_no": "2026000569",
-   "kind": "apt",
-   "name": "에르노 클래식 청주",
-   "type": "APT · 민영",
-   "builder": "코리아신탁(주)",
-   "constructor": "(주)대명건설",
-   "region": "충청북도",
-   "district": "청주시 청원구",
-   "address": "충청북도 청주시 청원구 오창읍 양청리 801번지 일원",
-   "supply_count": 612,
-   "price_min": 54835,
-   "price_max": 66267,
-   "announce_date": "2026-12-18",
-   "start_date": "2026-12-28",
-   "end_date": "2026-12-31",
-   "special_date": "2026-12-28",
-   "rank1_date": "2026-12-30",
-   "rank2_date": "2026-12-31",
-   "win_date": "2027-01-08",
-   "contract_start": "2027-01-19",
-   "contract_end": "2027-01-21",
-   "move_in": "2031-03",
-   "status": "청약중",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000569&pblancNo=2026000569",
-   "homepage": "https://에르노클래식청주.kr",
-   "phone": "15335060",
-   "price_cap": false,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "084.8100B",
-     "area": 119.9278,
-     "supply": 14,
-     "special": 31,
-     "price": 54835
-    },
-    {
-     "type": "084.9700C",
-     "area": 120.3403,
-     "supply": 13,
-     "special": 29,
-     "price": 55571
-    },
-    {
-     "type": "084.9800A",
-     "area": 120.8436,
-     "supply": 94,
-     "special": 263,
-     "price": 56079
-    },
-    {
-     "type": "096.8700B",
-     "area": 136.8392,
-     "supply": 58,
-     "special": 26,
-     "price": 65992
-    },
-    {
-     "type": "096.9000A",
-     "area": 137.409,
-     "supply": 58,
-     "special": 26,
-     "price": 66267
-    }
-   ],
-   "competition": {
-    "96A㎡ 1순위": 0.28,
-    "84A㎡ 1순위": 0.26,
-    "84C㎡ 1순위": 0.2,
-    "84B㎡ 1순위": 0.1,
-    "96B㎡ 1순위": 0.05
-   },
-   "competition_note": "전 주택형 미달 (신청자가 공급 세대수보다 적음)",
    "scraped_date": "2026-12-22"
   },
   {
@@ -834,6 +756,52 @@
    "scraped_date": "2026-12-29"
   },
   {
+   "id": "2026850060",
+   "pblanc_no": "2026850060",
+   "kind": "rent",
+   "name": "서면 지원 더뷰 드림아파트(공공지원민간임대)",
+   "type": "공공지원 민간임대",
+   "builder": "(주)지원홀딩스",
+   "region": "부산광역시",
+   "district": "부산진구",
+   "address": "부산광역시 부산진구 부전동 390-1",
+   "supply_count": 62,
+   "price_min": 21120,
+   "price_max": 25280,
+   "announce_date": "2026-12-31",
+   "start_date": "2027-01-05",
+   "end_date": "2027-01-06",
+   "win_date": "2027-01-12",
+   "contract_start": "2027-01-18",
+   "contract_end": "2027-01-20",
+   "move_in": "2028-02",
+   "status": "청약예정",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850060&pblancNo=2026850060&houseSecd=03",
+   "homepage": "http://지원더뷰드림.com",
+   "phone": "0512711140",
+   "price_cap": false,
+   "speculation_area": false,
+   "public_land": false,
+   "units": [
+    {
+     "type": "49B",
+     "area": 75.084,
+     "supply": 55,
+     "special": 0,
+     "price": 21120
+    },
+    {
+     "type": "59D",
+     "area": 90.3631,
+     "supply": 7,
+     "special": 0,
+     "price": 25280
+    }
+   ],
+   "competition": {},
+   "scraped_date": "2027-01-01"
+  },
+  {
    "id": "2026000636",
    "pblanc_no": "2026000636",
    "kind": "apt",
@@ -1373,153 +1341,6 @@
     }
    ],
    "competition": {},
-   "scraped_date": "2026-12-22"
-  },
-  {
-   "id": "2026000610",
-   "pblanc_no": "2026000610",
-   "kind": "apt",
-   "name": "남한산성입구역 한신더휴 아르크엘",
-   "type": "APT · 민영",
-   "builder": "금광동4071번지가로주택정비사업조합",
-   "constructor": "한신공영(주)",
-   "region": "경기도",
-   "district": "성남시 중원구",
-   "address": "경기도 성남시 중원구 금광동 4071번지 일원",
-   "supply_count": 140,
-   "price_min": 19540,
-   "price_max": 149330,
-   "announce_date": "2026-12-11",
-   "start_date": "2026-12-21",
-   "end_date": "2026-12-24",
-   "special_date": "2026-12-21",
-   "rank1_date": "2026-12-22",
-   "rank2_date": "2026-12-24",
-   "win_date": "2026-12-31",
-   "contract_start": "2027-01-12",
-   "contract_end": "2027-01-14",
-   "move_in": "2030-05",
-   "status": "발표대기",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000610&pblancNo=2026000610",
-   "homepage": "https://arc-thehue.com",
-   "phone": "16441140",
-   "price_cap": false,
-   "speculation_area": true,
-   "public_land": false,
-   "units": [
-    {
-     "type": "015.9900",
-     "area": 22.5,
-     "supply": 1,
-     "special": 0,
-     "price": 19540
-    },
-    {
-     "type": "059.9900",
-     "area": 82.5,
-     "supply": 11,
-     "special": 10,
-     "price": 116310
-    },
-    {
-     "type": "075.9900B",
-     "area": 102.19,
-     "supply": 18,
-     "special": 22,
-     "price": 126700
-    },
-    {
-     "type": "075.9900A",
-     "area": 102.7,
-     "supply": 8,
-     "special": 9,
-     "price": 129270
-    },
-    {
-     "type": "084.9900B",
-     "area": 113.8,
-     "supply": 18,
-     "special": 20,
-     "price": 140380
-    },
-    {
-     "type": "084.9900A",
-     "area": 114.5,
-     "supply": 2,
-     "special": 5,
-     "price": 138360
-    },
-    {
-     "type": "104.9900",
-     "area": 140.39,
-     "supply": 14,
-     "special": 2,
-     "price": 149330
-    }
-   ],
-   "competition": {
-    "15㎡ 1순위": 21.0,
-    "84A㎡ 1순위": 16.0,
-    "75A㎡ 1순위": 10.12,
-    "75B㎡ 1순위": 7.61,
-    "59㎡ 1순위": 7.0,
-    "84B㎡ 1순위": 2.5,
-    "104㎡ 1순위": 1.73
-   },
-   "scraped_date": "2026-12-22"
-  },
-  {
-   "id": "2026000606",
-   "pblanc_no": "2026000606",
-   "kind": "apt",
-   "name": "양정엘리온",
-   "type": "APT · 민영",
-   "builder": "양정1가로구역 가로주택정비사업조합",
-   "constructor": "(주)온라이프건설",
-   "region": "부산광역시",
-   "district": "부산진구",
-   "address": "부산광역시 부산진구 양정동 320-1번지 일원(양정1가로구역가로주택정비사업)",
-   "supply_count": 70,
-   "price_min": 50145,
-   "price_max": 50145,
-   "announce_date": "2026-12-11",
-   "start_date": "2026-12-21",
-   "end_date": "2026-12-23",
-   "special_date": "2026-12-21",
-   "rank1_date": "2026-12-22",
-   "rank2_date": "2026-12-23",
-   "win_date": "2026-12-31",
-   "contract_start": "2027-01-11",
-   "contract_end": "2027-01-13",
-   "move_in": "2027-03",
-   "status": "발표대기",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000606&pblancNo=2026000606",
-   "homepage": "https://양정엘리온.com",
-   "phone": "0518645177",
-   "price_cap": false,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "059.8218B",
-     "area": 79.0513,
-     "supply": 27,
-     "special": 25,
-     "price": 50145
-    },
-    {
-     "type": "059.9958A",
-     "area": 79.5641,
-     "supply": 8,
-     "special": 10,
-     "price": 50145
-    }
-   ],
-   "competition": {
-    "59A㎡ 1순위": 0.17,
-    "59B㎡ 1순위": 0.04
-   },
-   "competition_note": "전 주택형 미달 (신청자가 공급 세대수보다 적음)",
    "scraped_date": "2026-12-22"
   },
   {
@@ -2089,6 +1910,84 @@
    "scraped_date": "2026-12-22"
   },
   {
+   "id": "2026000569",
+   "pblanc_no": "2026000569",
+   "kind": "apt",
+   "name": "에르노 클래식 청주",
+   "type": "APT · 민영",
+   "builder": "코리아신탁(주)",
+   "constructor": "(주)대명건설",
+   "region": "충청북도",
+   "district": "청주시 청원구",
+   "address": "충청북도 청주시 청원구 오창읍 양청리 801번지 일원",
+   "supply_count": 612,
+   "price_min": 54835,
+   "price_max": 66267,
+   "announce_date": "2026-12-18",
+   "start_date": "2026-12-28",
+   "end_date": "2026-12-31",
+   "special_date": "2026-12-28",
+   "rank1_date": "2026-12-30",
+   "rank2_date": "2026-12-31",
+   "win_date": "2027-01-08",
+   "contract_start": "2027-01-19",
+   "contract_end": "2027-01-21",
+   "move_in": "2031-03",
+   "status": "발표대기",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000569&pblancNo=2026000569",
+   "homepage": "https://에르노클래식청주.kr",
+   "phone": "15335060",
+   "price_cap": false,
+   "speculation_area": false,
+   "public_land": false,
+   "units": [
+    {
+     "type": "084.8100B",
+     "area": 119.9278,
+     "supply": 14,
+     "special": 31,
+     "price": 54835
+    },
+    {
+     "type": "084.9700C",
+     "area": 120.3403,
+     "supply": 13,
+     "special": 29,
+     "price": 55571
+    },
+    {
+     "type": "084.9800A",
+     "area": 120.8436,
+     "supply": 94,
+     "special": 263,
+     "price": 56079
+    },
+    {
+     "type": "096.8700B",
+     "area": 136.8392,
+     "supply": 58,
+     "special": 26,
+     "price": 65992
+    },
+    {
+     "type": "096.9000A",
+     "area": 137.409,
+     "supply": 58,
+     "special": 26,
+     "price": 66267
+    }
+   ],
+   "competition": {
+    "96A㎡ 1순위": 0.28,
+    "84A㎡ 1순위": 0.26,
+    "84C㎡ 1순위": 0.2,
+    "84B㎡ 1순위": 0.1,
+    "96B㎡ 1순위": 0.05
+   },
+   "competition_note": "전 주택형 미달 (신청자가 공급 세대수보다 적음)",
+   "scraped_date": "2026-12-22"
+  },
+  {
    "id": "2026000623",
    "pblanc_no": "2026000623",
    "kind": "apt",
@@ -2245,89 +2144,6 @@
     "84B㎡": 1.3
    },
    "scraped_date": "2026-12-24"
-  },
-  {
-   "id": "2026910325",
-   "pblanc_no": "2026910325",
-   "kind": "remndr",
-   "name": "더샵 트리센트(조합원 자격상실 세대분)",
-   "type": "APT 무순위·잔여세대",
-   "builder": "문현마루지역주택조합",
-   "region": "부산광역시",
-   "district": "남구",
-   "address": "부산광역시 남구 문현동 334번지 일원",
-   "supply_count": 2,
-   "price_min": 82300,
-   "price_max": 82300,
-   "announce_date": "2026-12-22",
-   "start_date": "2026-12-28",
-   "end_date": "2026-12-28",
-   "win_date": "2026-12-31",
-   "contract_start": "2027-01-08",
-   "contract_end": "2027-01-08",
-   "move_in": "2029-12",
-   "status": "발표대기",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910325&pblancNo=2026910325",
-   "homepage": "https://www.더샵트리센트.kr",
-   "phone": "16003384",
-   "price_cap": false,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "084.4817",
-     "area": 84.4817,
-     "supply": 2,
-     "special": 0,
-     "price": 82300
-    }
-   ],
-   "competition": {
-    "84㎡": 18.5
-   },
-   "scraped_date": "2026-12-23"
-  },
-  {
-   "id": "2026910330",
-   "pblanc_no": "2026910330",
-   "kind": "remndr",
-   "name": "호반써밋 초량",
-   "type": "APT 무순위·잔여세대",
-   "builder": "초량3구역주택재개발정비사업조합",
-   "region": "부산광역시",
-   "district": "동구",
-   "address": "부산광역시 동구 초량3동 659번지 일원",
-   "supply_count": 45,
-   "price_min": 56320,
-   "price_max": 56320,
-   "announce_date": "2026-12-21",
-   "start_date": "2026-12-28",
-   "end_date": "2026-12-28",
-   "win_date": "2026-12-31",
-   "contract_start": "2027-01-06",
-   "contract_end": "2027-01-06",
-   "move_in": "2029-08",
-   "status": "발표대기",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910330&pblancNo=2026910330",
-   "homepage": "https://hobansummit-choryang.co.kr/",
-   "phone": "16703235",
-   "price_cap": false,
-   "speculation_area": false,
-   "public_land": false,
-   "units": [
-    {
-     "type": "059.9445A",
-     "area": 59.9445,
-     "supply": 45,
-     "special": 0,
-     "price": 56320
-    }
-   ],
-   "competition": {
-    "59A㎡": 0.4
-   },
-   "competition_note": "전 주택형 미달 (신청자가 공급 세대수보다 적음)",
-   "scraped_date": "2026-12-22"
   },
   {
    "id": "2026910326",
